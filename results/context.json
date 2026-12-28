@@ -1,0 +1,57 @@
+{
+ "same": {
+  "0": {
+   "batteries": 54,
+   "final": 21.1,
+   "final_median": 20.1,
+   "line": 39.9
+  },
+  "25": {
+   "batteries": 54,
+   "final": 20.7,
+   "final_median": 17.1,
+   "line": 59.0
+  },
+  "50": {
+   "batteries": 54,
+   "final": 19.8,
+   "final_median": 17.2,
+   "line": 54.4
+  },
+  "100": {
+   "batteries": 54,
+   "final": 19.7,
+   "final_median": 15.8,
+   "line": 47.8
+  },
+  "150": {
+   "batteries": 54,
+   "final": 20.0,
+   "final_median": 18.7,
+   "line": 40.3
+  },
+  "200": {
+   "batteries": 54,
+   "final": 19.3,
+   "final_median": 16.0,
+   "line": 32.8
+  }
+ },
+ "twins": {
+  "mape": 22.6,
+  "median": 15.0,
+  "batteries": 59
+ },
+ "habit": {
+  "real": {
+   "charging twice as fast": 0.77,
+   "using twice as fast": 1.23,
+   "using twice as much each time": 0.77
+  },
+  "simulated": {
+   "charging twice as fast": 0.64,
+   "using twice as fast": 0.94,
+   "using twice as much each time": 1.08
+  }
+ }
+}

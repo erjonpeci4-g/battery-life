@@ -50,9 +50,10 @@ def temperature():
 
 
 if __name__ == "__main__":
-    t, d = (json.loads(Path(f"results/{f}.json").read_text()) for f in ("test", "dev"))
-    pick = lambda r: {k: dict(mape=v["mape"], mape_90=v["mape_90"]) for k, v in r["methods"].items()}
+    t, d, x = (json.loads(Path(f"results/{f}.json").read_text()) for f in ("test", "dev", "context"))
+    pick = lambda r: {k: dict(mape=v["mape"], median=v["median"]) for k, v in r["methods"].items()}
     data = dict(charge=CHARGE, depth=DEPTH, use=USE, habits=habits(), batteries=batteries(), temperature=temperature(), n=N,
-                windows={n: dict(batteries=v["batteries"], range=v["range"], methods=pick(v)) for n, v in t.items()}, leakage=d["leakage"])
+                windows={n: dict(batteries=v["batteries"], range=v["range"], methods=pick(v)) for n, v in t.items()}, gain_90=t[str(N)]["gain_over_line_90"], leakage=d["leakage"],
+                practice={k: d["windows"][str(N)]["methods"][k]["mape"] for k in ("real only", "real + simulator's guess")}, same=x["same"], twins=x["twins"])
     Path("app/data.json").write_text(json.dumps(data, separators=(",", ":")))
     print(len(data["habits"]), "ways,", len(data["batteries"]), "test batteries,", Path("app/data.json").stat().st_size // 1024, "KB", data["temperature"])

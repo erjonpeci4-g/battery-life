@@ -16,9 +16,9 @@ header{display:flex;justify-content:space-between;align-items:baseline;padding-t
 header b{font-weight:800;font-size:21px}
 a{color:inherit;text-underline-offset:4px}
 header span{display:flex;gap:26px}
-h1{font-weight:800;font-size:clamp(36px,4.5vw,62px);line-height:1;letter-spacing:-.03em;margin:26px 0 30px;max-width:17ch}
+h1{font-weight:800;font-size:clamp(36px,4.5vw,62px);line-height:1;letter-spacing:-.03em;margin:26px 0 18px;max-width:17ch}
 h2{font-weight:800;font-size:clamp(29px,3.2vw,43px);line-height:1.06;letter-spacing:-.025em;margin:0 0 12px}
-#top{display:grid;grid-template-columns:390px minmax(0,1fr);gap:70px;align-items:end;border-bottom:12px solid var(--ink)}
+#top{display:grid;grid-template-columns:430px minmax(0,1fr);gap:70px;align-items:end;border-bottom:12px solid var(--ink)}
 .controls{align-self:start;padding-bottom:36px}
 label{display:block;margin:0 0 27px}
 label em{font-style:normal;display:block}
@@ -34,12 +34,12 @@ input[type=range]::-moz-range-thumb{width:14px;height:26px;background:var(--ink)
 .text{font:500 18px Rubik,sans-serif;color:inherit;background:none;border:0;padding:16px 14px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 svg{display:block;width:100%;overflow:visible}
 svg text{font-family:Rubik,sans-serif;fill:var(--ink)}
-#say{font-size:21px;min-height:62px;max-width:56ch;margin:0 0 10px;font-weight:500}
+#say{font-size:20px;min-height:116px;margin:0 0 22px;font-weight:500}
 .legend{display:flex;gap:26px;flex-wrap:wrap;margin:14px 0 0}
 .legend i{display:inline-block;width:30px;height:12px;border-radius:3px;margin-right:9px;background:var(--ink)}
 .legend i.w{background:var(--white)}
 .legend i.o{width:13px;height:13px;border-radius:50%;border:3px solid var(--white);outline:2px solid var(--ink)}
-#real{padding-top:76px}
+#real{padding-top:76px}#again{padding-left:0}
 #real p{max-width:62ch;margin:0 0 20px}
 #all{margin:26px 0 0;border-bottom:12px solid var(--ink)}
 #all g{cursor:pointer}
@@ -53,8 +53,8 @@ svg text{font-family:Rubik,sans-serif;fill:var(--ink)}
 #proof p{margin:0;max-width:56ch}
 footer{padding-top:60px;padding-bottom:44px;font-size:16px}
 footer p{max-width:105ch;margin:0}
-@media(max-width:1000px){#top{grid-template-columns:minmax(0,1fr);gap:8px}.controls{padding-bottom:10px}#proof>div,#proof>div:nth-child(even){grid-column:1/-1}}
-@media(max-width:560px){body{font-size:17px}h1{margin:20px 0 22px}label{margin-bottom:19px}label strong{font-size:22px}header span{gap:18px;font-size:15px}.big{gap:24px}.big b{font-size:52px}.big div{max-width:106px;font-size:15px}#real{padding-top:54px}#say{font-size:19px;min-height:110px}}
+@media(max-width:1000px){#top{grid-template-columns:minmax(0,1fr);gap:8px}.controls{padding-bottom:10px}#proof{grid-template-columns:minmax(0,1fr)}#proof>div,#proof>div:nth-child(even){grid-column:auto}}
+@media(max-width:560px){body{font-size:17px}h1{margin:20px 0 22px}label{margin-bottom:19px}label strong{font-size:22px}header span{gap:18px;font-size:15px}.big{gap:24px}.big b{font-size:52px}.big div{max-width:106px;font-size:15px}#real{padding-top:54px}#say{font-size:18px;min-height:78px}}
 </style>
 </head>
 <body>
@@ -63,14 +63,15 @@ footer p{max-width:105ch;margin:0}
 <section id="top">
   <div class="controls">
     <h1>Which habit wears your battery out?</h1>
+    <p id="say" aria-live="polite"></p>
     <label><em>Charging it</em><strong id="tc"></strong><input type="range" id="c" min="0" step="1"></label>
     <label><em>Charge again after using</em><strong id="td"></strong><input type="range" id="d" min="0" step="1"></label>
     <label><em>Using a full battery up</em><strong id="tu"></strong><input type="range" id="u" min="0" step="1"></label>
     <button class="go" id="example">Use an example</button><button class="text" id="gentle">Longest life</button>
   </div>
-  <div><p id="say" aria-live="polite"></p><div id="stacks"></div></div>
+  <div><div id="stacks"></div></div>
 </section>
-<section><p class="legend"><span><i></i>full charges you can count on</span><span><i class="w"></i>could go either way</span><span>One plate is 20 full charges.</span></p></section>
+<section><p class="legend"><span><i></i>full charges it should reach</span><span><i class="w"></i>could go either way</span><span id="held"></span></p></section>
 
 <section id="real">
   <h2 id="rt"></h2>
@@ -98,17 +99,17 @@ function stack(x,floor,w,px,low,high,hollow){
 }
 const way=o=>D.habits.find(h=>h.c==D.charge[o.c][0]&&h.d==D.depth[o.d][0]&&h.u==D.use[o.u][0])
 /* the best value of one habit, others unchanged; only ways close to something really tested */
-function better(k){const list={c:D.charge,d:D.depth}[k]; let best=at[k]; list.forEach((_,i)=>{const h=way({...at,[k]:i}); if(h.near&&h.life>way({...at,[k]:best}).life)best=i}); return {...at,[k]:best}}
+function better(k){const list={c:D.charge,d:D.depth}[k]; let best=at[k]; list.forEach((_,i)=>{const h=way({...at,[k]:i}); if(i<at[k]&&h.near&&h.life>way({...at,[k]:best}).life)best=i}); return {...at,[k]:best}}
 function habits(){
   const h=way(at), c=better('c'), d=better('d'), hc=way(c), hd=way(d)
   $('#tc').textContent='full in '+D.charge[at.c][1]; $('#td').textContent=D.depth[at.d][1]; $('#tu').textContent='empty in '+D.use[at.u][1]
   for(const k of 'cdu'){$('#'+k).value=k=='c'?at.c:at[k];$('#'+k).setAttribute('aria-valuetext',$('#t'+k).textContent)}
   const gc=hc.life-h.life, gd=hd.life-h.life, g=Math.max(gc,gd)
   $('#say').textContent=(g<30?`About ${num(h.life)} full charges. Changing one habit would add almost nothing.`:gc>gd?`About ${num(h.life)} full charges. Your charger costs the most: a slower one adds about ${num(gc)}.`:`About ${num(h.life)} full charges. Using so much at a time costs the most: charging sooner adds about ${num(gd)}.`)+(h.near?'':' No real battery was tested quite like this, so take it as a rough guess.')
-  const W=$('#stacks').clientWidth, small=W<560, H=small?390:520, max=Math.max(...D.habits.filter(x=>x.near).map(x=>x.high)), px=(H-72)/(max/PLATE), gap=small?12:46, w=(W-(small?30:54)-2*gap)/3, x0=small?30:54
+  const W=$('#stacks').clientWidth, small=W<560, H=small?390:590, max=Math.max(...D.habits.filter(x=>x.near).map(x=>x.high)), px=(H-72)/(max/PLATE), gap=small?12:46, w=(W-(small?30:54)-2*gap)/3, x0=small?30:54
   let s=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Life now ${num(h.life)}, with a slower charger ${num(hc.life)}, charging sooner ${num(hd.life)} full charges">`
   for(let v=500;v<max;v+=500)s+=`<path d="M0 ${H-v/PLATE*px}H${W}" stroke="${FACE}" stroke-opacity=".28"/><text x="0" y="${H-v/PLATE*px-7}" font-size="${small?13:15}">${v.toLocaleString('en-US')}</text>`
-  const cols=[[h,'Your way',''],[hc,'Slower charger',c.c==at.c?'already the best':'full in '+D.charge[c.c][1]],[hd,'Charging sooner',d.d==at.d?'already the best':'after '+D.depth[d.d][1]]]
+  const cols=[[h,'Your way',''],[hc,'Slower charger',c.c==at.c?'would add nothing':'full in '+D.charge[c.c][1]],[hd,'Charging sooner',d.d==at.d?'would add nothing':'after '+D.depth[d.d][1]]]
   cols.forEach(([o,name,sub],i)=>{const x=x0+i*(w+gap), y=H-Math.round(o.high/PLATE)*px-w*.07-12, f=small?14:18
     s+=stack(x,H,w,px,o.low,o.high)+`<text x="${x}" y="${y-(small?38:46)}" font-size="${small?26:40}" font-weight="800" letter-spacing="-1">${num(o.life)}</text><text x="${x}" y="${y-(small?20:22)}" font-size="${small?12.5:f}" font-weight="600">${name}</text><text x="${x}" y="${y-2}" font-size="${small?11.5:15}">${sub||num(o.low)+' to '+num(o.high)}</text>`})
   $('#stacks').innerHTML=s+'</svg>'
@@ -118,7 +119,7 @@ function real(){
   const B=D.batteries, W=$('#all').clientWidth, H=W<560?270:340, max=Math.max(...B.map(b=>Math.max(b.high,b.life)))*1.05, p=W/B.length, w=p*.72, Y=v=>H-v/max*H
   const hit=B.filter(b=>b.inside).length
   $('#rt').textContent=shown?`The range was right for ${hit} of ${B.length}.`:`${B.length} real batteries it had never seen`
-  $('#rs').textContent=shown?`It promised 8 in 10. Tap a battery to look closer.`:`For each one, the model looked at the first ${D.n} full charges and said how long it would last. Each column is one battery.`
+  $('#rs').textContent=shown?`It promised 8 in 10, so its ranges were too narrow. Tap a battery to look closer.`:`For each one, the model looked at the first ${D.n} full charges and said how long it would last. Each column is one battery.`
   let s=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Forecast ranges of ${B.length} batteries">`
   B.forEach((b,i)=>{const x=i*p+(p-w)/2
     s+=`<g data-i="${i}" tabindex="0" role="button" aria-label="Battery ${b.name}"><rect x="${i*p}" y="0" width="${p}" height="${H}" fill="${chosen==i?'var(--deep)':'transparent'}"/>`
@@ -133,22 +134,24 @@ function real(){
 }
 function proof(){
   const w=D.windows, m=w[D.n].methods, L=D.leakage, r=Math.round, T=D.temperature, big=(v,t,o)=>`<div class="${o?'other':''}"><b>${r(v)}%</b>${t}</div>`
-  const f=n=>w[n].methods['final model'].mape
-  $('#proof').innerHTML=`<div><h2>Half the error of a straight line</h2><div class="big">${big(m['straight line'].mape,'off with a straight line',1)}${big(m['final model'].mape,'off with this model')}</div><p>Average miss after ${D.n} full charges, on ${w[D.n].batteries} real batteries used in ways the model had not seen.</p></div>
-  <div><h2>Watching longer helps</h2><div class="big">${big(f(0),'from habits alone')}${big(f(50),'after 50 full charges')}${big(f(200),'after 200')}</div></div>
+  const lost=(m['straight line'].mape-m['final model'].mape)/m['straight line'].mape, S=D.same, P=D.practice
+  $('#proof').innerHTML=`<div><h2>${Math.round(lost*100)}% less error than a straight line</h2><div class="big">${big(m['straight line'].mape,'off with a straight line',1)}${big(m['final model'].mape,'off with this model')}</div><p>Average miss after ${D.n} full charges, on ${w[D.n].batteries} real batteries used in ways the model had not seen. The middle miss fell from ${r(m['straight line'].median)}% to ${r(m['final model'].median)}%. With so few ways of use the gain is not certain: anything from ${-r(D.gain_90[0])} points worse to ${r(D.gain_90[1])} better.</p></div>
+  <div><h2>Even twins differ</h2><div class="big">${big(D.twins.mape,'off when guessing from its own twins')}</div><p>Batteries of the same make, used in exactly the same way, still wear out at very different times. A forecast from habits can hardly do much better.</p></div>
+  <div><h2>Watching longer hardly helps</h2><div class="big">${big(S[0].final,'off from habits alone')}${big(S[100].final,'after 100 full charges')}${big(S[200].final,'after 200')}</div><p>The same ${S[200].batteries} batteries each time: those that lived past 200.</p></div>
+  <div><h2>Did simulated batteries help? No</h2><div class="big">${big(P['real only'],'off without them')}${big(P["real + simulator's guess"],'off with them')}</div><p>${T.reduce((s,t)=>s+t.n,0)} virtual batteries, measured on the practice batteries.</p></div>
   <div><h2>A wrong exam flatters the model</h2><div class="big">${big(L.row_random.mape,'off in the wrong exam',1)}${big(L.row_new_way.mape,'off in the fair exam')}</div><p>Same model, same batteries, asked at every check-up how much life is left. The wrong exam shuffles the check-ups, so the model has already met the battery it is asked about.</p></div>
-  <div id="heat"><h2>Cold and heat, simulated</h2><div id="hs" style="margin:14px 0 12px"></div><p>${T.reduce((s,t)=>s+t.n,0)} virtual batteries. The real ones were all kept at 30 °C, so this part is not checked against real ones.</p></div>`
+  <div id="heat"><h2>Cold and heat, simulated</h2><div id="hs" style="margin:14px 0 12px"></div><p>Not checked against real batteries, which were all kept at 30 °C. Do not keep a battery hot because of this: heat also ages a battery at rest, which the simulation leaves out.</p></div>`
   const W=$('#hs').clientWidth, H=210, max=Math.max(...T.map(t=>t.life)), hw=(W-3*18)/4, px=(H-62)/(max/PLATE)
   $('#hs').innerHTML=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Simulated life by temperature">`+T.map((t,i)=>{const x=i*(hw+18);return stack(x,H-26,hw,px,t.life,t.life,1)+`<text x="${x}" y="${H-26-Math.round(t.life/PLATE)*px-hw*.07-9}" font-size="21" font-weight="800">${num(t.life)}</text><text x="${x}" y="${H-3}" font-size="15">${t.low}–${t.high} °C</text>`}).join('')+'</svg>'
 }
 const idx=(l,v)=>l.findIndex(x=>x[0]==v)
-fetch('data.json').then(r=>r.json()).then(d=>{D=d; D.batteries.sort((a,b)=>a.said-b.said)
+fetch('data.json').then(r=>r.json()).then(d=>{D=d; $('#held').textContent=`One plate is 20 full charges. The range was right for ${Math.round(D.windows[0].range.held*100)}% of batteries it had not seen.`; D.batteries.sort((a,b)=>a.said-b.said)
   for(const [k,l] of [['c',D.charge],['d',D.depth],['u',D.use]]){$('#'+k).max=l.length-1;$('#'+k).oninput=e=>{at[k]=+e.target.value;habits()}}
-  const example=()=>{at={c:idx(D.charge,2),d:idx(D.depth,1),u:0};habits()}
+  const example=()=>{at={c:idx(D.charge,2.5),d:idx(D.depth,.5),u:0};habits()}
   $('#example').onclick=example
   $('#gentle').onclick=()=>{const b=D.habits.filter(h=>h.near).reduce((a,x)=>x.life>a.life?x:a);at={c:idx(D.charge,b.c),d:idx(D.depth,b.d),u:idx(D.use,b.u)};habits()}
   $('#reveal').onclick=()=>{shown=true;real()};$('#again').onclick=()=>{shown=false;real()}
-  at={c:idx(D.charge,1),d:idx(D.depth,.75),u:0}
+  at={c:idx(D.charge,2),d:idx(D.depth,.75),u:0}
   const draw=()=>{habits();real();proof()};document.fonts.ready.then(draw);let q;addEventListener('resize',()=>{clearTimeout(q);q=setTimeout(draw,80)})
   if(location.hash)setTimeout(()=>$(location.hash)?.scrollIntoView(),60)})
 </script>
