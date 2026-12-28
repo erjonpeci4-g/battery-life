@@ -4,7 +4,7 @@ from pathlib import Path
 import numpy as np
 import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from learn.data import life, real, split, families, V
+from learn.data import life, real, simulated, split, families, V
 from learn.features import features, straight_line, seen, alive
 from learn.score import folds, errors
 from learn.study import width
@@ -74,3 +74,33 @@ def test_range_covers_what_it_promises():
 def test_pybamm_agreed_with_known_answers():
     for n in ("film", "notebook"):
         assert json.loads((Path(__file__).parent.parent / f"tools_check/result_{n}.json").read_text())["agrees"]
+
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def test_app_shows_the_scored_results():
+    d, t = (json.loads((ROOT / f).read_text()) for f in ("app/data.json", "results/test.json"))
+    each = {e["name"]: e for e in t["100"]["each"]}
+    assert len(d["batteries"]) == 59 and all(b["said"] == each[b["name"]]["said"] and b["life"] == each[b["name"]]["life"] for b in d["batteries"])
+    assert sum(b["low"] - 1 <= b["life"] <= b["high"] + 1 for b in d["batteries"]) == pytest.approx(t["100"]["range"]["held"] * 59, abs=1)
+    assert all(h["low"] < h["life"] < h["high"] for h in d["habits"])
+
+
+def test_virtual_batteries_are_complete():
+    s = simulated()
+    assert len(s) == 384 and len({c["way"] for c in s}) == 128
+    assert all(20 < c["life"] < 2000 for c in s)
+    assert all(c["curves"][0, 0] == pytest.approx(1) and np.all(np.diff(c["curves"][:, 0]) < .01) for c in s)
+
+
+def test_a_shuffled_answer_is_not_learned():
+    """Give the model scrambled lives: if it still did well, something would be leaking."""
+    from learn.models import Both
+    from learn.features import table
+    from learn.score import out_of_fold
+    dev, _ = split(real()); fam = families()
+    X, y, c = table(dev, 100); g = [fam[x["way"]] for x in c]
+    z = np.random.default_rng(1).permutation(y)
+    good, bad = (np.corrcoef(v, out_of_fold(Both, X, v, g))[0, 1] for v in (y, z))
+    assert good > .7 and abs(bad) < .25

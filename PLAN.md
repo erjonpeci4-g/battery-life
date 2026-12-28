@@ -32,11 +32,24 @@ Tools: PyBaMM 26.12.1 (BSD 3-clause), LightGBM 4.7 (MIT), scikit-learn, NumPy, S
 - **Published ageing speeds are far too slow** for this cheap real cell (2% loss in 700 charges), so they are multiplied. The factors were picked from a few tries on five DEVELOPMENT ways of use (`sim/calibrate.py`).
 - **Five times faster ageing** (`FAST`): every slow ageing rate times 5, so one simulated cycle stands for five. Checked against full simulations in `sim/check_fast.py`: life within 0.3%. An earlier version was 5% off because the check-ups were sped up too; fixed.
 
-## Where it stands (28 December 2026, 17:35). Go on from here
-Done: PyBaMM checks, real data table, faster ageing check, models chosen on development data (half trees, half ridge: 20.0% error after 100 full charges against 39.6% for the straight line, 5 grouped folds), new page design (claimed in DESIGNS.md).
-The test batteries have NOT been scored yet. `app/data.json` does not exist yet: the page was only tried with made-up placeholder numbers, which were removed.
-1. `python sim/run.py` was running (384 virtual batteries, resumable, `simrun.log`). When finished: `python sim/run.py pack`.
-2. `python learn/study.py dev`. Choose the model from that, write `results/settings.json` as {"model": "real only"} (or the winner), commit it, THEN `python learn/study.py test` once, then `python learn/repeat.py`.
-3. `python app/build.py`, look at the page at 1600 and 390 wide (new design not yet seen on phone width; `#say` leaves a gap on the right side at the top).
-4. Fill the @...@ marks in EXPLAIN.md. Write README.md, SKILLS.md, requirements.txt (pinned), handoff/ (portfolio.md, demo.json, shots at 1600x1000).
-5. `python make_zip.py`, try it from an empty folder, run the tests, commit, push. Delete data/raw (10 GB) only when nothing needs it any more.
+- **Model choice** (development batteries only, `results/dev.json`): half trees, half ridge, real data only, 20.0% error after 100 charges. Adding simulated batteries gave 20.2 to 22.8%. Frozen in `results/settings.json` and committed (bb9092d) before the test batteries were scored (c98611d).
+- **No second try.** The test came out worse than practice and the range too narrow. Nothing was changed after seeing it.
+- **Full run in Docker** starts from the two saved tables; making those again needs the 10 GB download and some hours of simulation.
+
+## Results (test batteries, scored once: 59 batteries, 15 ways of use, 14 families)
+| First full charges | Straight line | Final model | Gain, 90% interval | Range held (80% promised) |
+|---|---|---|---|---|
+| 0 (habits only) | 62%* | 29% | 17 to 53 | 81% |
+| 25 | 80% | 28% | 30 to 77 | 81% |
+| 50 | 64% | 27% | 21 to 55 | 75% |
+| **100** | **46%** | **32%** | **-4 to 29** | **70%** |
+| 150 (55 batteries) | 40% | 21% | 14 to 23 | 80% |
+| 200 (54 batteries) | 33% | 19% | 8 to 19 | 70% |
+
+*No fade to draw a line through yet: the middle life of the training batteries.
+Average miss in percent. Intervals draw whole ways of use again and again. Early rows include batteries that die young, later rows do not, so compare across rows only with `same` in `results/context.json`: on the same 54 batteries the model goes 21, 21, 20, 20, 20, 19%.
+
+**Does simulation help real predictions? No, not dependably.** Development: no gain at any amount of real data, 3 to 44 ways of use. Test after 100 charges: real only 31.9%, with the simulator's guess 31.0%, simulator corrected by real 27.0%, one mixed set 27.9%; paired 90% intervals all include zero (`results/simulation.json`). Simulated only, no real training data: 34.4%, better than the straight line's 46.1%, though its ageing speeds had been set on five development ways.
+**Leakage** (development, same model): random check-ups 16.2%, new battery 28.7%, new way of use 30.4%. Whole batteries at random 17.5%, new ways 20.0%.
+**Twins** (each test battery guessed from its sisters): 22.6%.
+**Checks looked at after scoring** (`learn/compare.py`, `learn/look.py`) explain the result; nothing was chosen from them.
