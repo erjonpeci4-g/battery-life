@@ -109,5 +109,54 @@ def dev():
     print(json.dumps(r["few"], indent=1)); print(json.dumps(l, indent=1))
 
 
+def frozen():
+    return json.loads((OUT / "settings.json").read_text())
+
+
+def fit_final(n, method):
+    """Trained on every development battery, with the range width taken from batteries it had not seen."""
+    dev, _ = split(real()); fam = families()
+    X, y, cells = table(dev, n); g = [fam[c["way"]] for c in cells]
+    make = {"ridge": Line, **methods(n)[0]}[method]
+    miss = [y - out_of_fold(make, X, y, g, 5, s) for s in range(REPEATS)]
+    return make().fit(X, y), float(np.mean([width(m) for m in miss])), X, y, cells
+
+
+def spread(cells, e, seed=0):
+    """90% interval for a mean error, drawing whole ways of use again and again, because sister batteries are not independent."""
+    ways = np.array([c["way"] for c in cells]); names = np.unique(ways); rng = np.random.default_rng(seed)
+    means = [np.mean(np.concatenate([e[ways == w] for w in rng.choice(names, len(names))])) for _ in range(2000)]
+    return [round(float(v), 1) for v in np.percentile(means, [5, 95])]
+
+
+def score_window(n):
+    f = frozen(); _, test = split(real())
+    model, w, X, y, cells = fit_final(n, f["model"])
+    Xt, yt, ct = table(test, n)
+    make, sim = methods(n)
+    a, b = baselines(cells + ct, np.r_[y, yt], np.r_[np.ones(len(y), bool), np.zeros(len(yt), bool)], np.r_[np.zeros(len(y), bool), np.ones(len(yt), bool)], n)
+    p = {"middle life": a, "straight line": b, "way of use only": Trees(cols=[0, 1, 2]).fit(X, y).predict(Xt), "simulated only": sim.predict(Xt), "final model": model.predict(Xt)}
+    p |= {k: m().fit(X, y).predict(Xt) for k, m in make.items() if k != f["model"]}
+    r = {}
+    for k, v in p.items():
+        e = abs(np.exp(v) - np.exp(yt)) / np.exp(yt) * 100
+        r[k] = {q: round(z, 2) for q, z in errors(yt, v).items()} | dict(mape_90=spread(ct, e))
+    q = p["final model"]; hit = abs(q - yt) <= w
+    d = abs(np.exp(b) - np.exp(yt)) / np.exp(yt) * 100 - abs(np.exp(q) - np.exp(yt)) / np.exp(yt) * 100
+    each = [dict(name=c["name"], way=c["way"], life=round(float(np.exp(t))), line=round(float(np.exp(l))), said=round(float(np.exp(m))), low=round(float(np.exp(m - w))), high=round(float(np.exp(m + w))), inside=bool(h))
+            for c, t, l, m, h in zip(ct, yt, b, q, hit)]
+    return n, dict(batteries=len(yt), ways=len({c["way"] for c in ct}), methods=r, gain_over_line_90=spread(ct, d), range=dict(promised=RANGE, held=round(float(hit.mean()), 3), factor=round(float(np.exp(w)), 3)), each=each)
+
+
+def test():
+    with ProcessPoolExecutor(3) as pool:
+        r = dict(pool.map(score_window, WINDOWS))
+    (OUT / "test.json").write_text(json.dumps(r, indent=1))
+    for n, v in r.items():
+        print("first", n, "charges:", v["batteries"], "batteries,", v["ways"], "ways, range", v["range"], "gain", v["gain_over_line_90"])
+        for k, m in v["methods"].items():
+            print(f"   {k:30s} mape {m['mape']:6.1f} {m['mape_90']}  median {m['median']:5.1f}  mae {m['mae']:4.0f}")
+
+
 if __name__ == "__main__":
-    dict(dev=dev)[sys.argv[1]]()
+    dict(dev=dev, test=test)[sys.argv[1]]()

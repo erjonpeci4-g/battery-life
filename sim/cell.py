@@ -14,6 +14,7 @@ import pybamm
 NOMINAL = 5.0                              # A.h, the size of the simulated cell
 V_GRID = np.linspace(3.0, 4.18, 119)       # every 0.01 V, as in learn/data.py
 CHECK_EVERY = 25                           # full charges between check-ups
+FAST = 5                                   # ageing runs 5 times faster, so 1 simulated cycle stands for 5 (checked in sim/check_fast.py)
 END = 0.8                                  # life ends at 80% of the first measured capacity
 OPTIONS = {"SEI": "solvent-diffusion limited", "SEI porosity change": "false",
            "lithium plating": "partially reversible", "lithium plating porosity change": "false",
@@ -28,13 +29,26 @@ FACTORS = {"sei": "SEI solvent diffusivity [m2.s-1]",
            "thick_p": "Positive electrode thickness [m]"}
 
 
-def parameters(cell):
+def faster(p, fast):
+    """Multiplies the speed of every slow ageing step and leaves charging and discharging alone.
+
+    Film: thickness squared grows with diffusivity times time, so 5 x diffusivity is 5 x time. The other steps are rates.
+    """
+    for k in ("SEI solvent diffusivity [m2.s-1]", "Dead lithium decay constant [s-1]", "Negative electrode LAM constant proportional term [s-1]",
+              "Positive electrode LAM constant proportional term [s-1]"):
+        p[k] = p[k] * fast
+    crack = p["Negative electrode cracking rate"]
+    p["Negative electrode cracking rate"] = lambda T: crack(T) * fast
+    return p
+
+
+def parameters(cell, fast=FAST):
     p = pybamm.ParameterValues("OKane2022")
     p["Lower voltage cut-off [V]"] = 2.8
     p["Ambient temperature [K]"] = p["Initial temperature [K]"] = 273.15 + cell["temp_c"]
     for k, name in FACTORS.items():
         p[name] = p[name] * cell.get(k, 1.0)
-    return p
+    return faster(p, fast)
 
 
 def simulator(p, steps):
@@ -60,10 +74,10 @@ def curve(sol):
     return np.interp(V_GRID, v[order], (q - q[0])[order]) / NOMINAL
 
 
-def run(cell, max_efc=3000, log=None):
-    p = parameters(cell)
-    per_block = max(1, round(CHECK_EVERY / cell["depth"]))
-    check, age = simulator(p, CHECKUP), simulator(p, ageing(cell, per_block))
+def run(cell, max_efc=3000, log=None, fast=FAST):
+    p = parameters(cell, fast)
+    per_block = max(1, round(CHECK_EVERY / cell["depth"] / fast))
+    check, age = simulator(parameters(cell, 1), CHECKUP), simulator(p, ageing(cell, per_block))     # check-ups age at normal speed
     sol = check.solve(initial_soc=0.5, calc_esoh=False)
     curves, efc, cycles = [curve(sol)], [0.0], [0]
     side = [losses(sol)]
@@ -72,9 +86,9 @@ def run(cell, max_efc=3000, log=None):
         before = state["Throughput capacity [A.h]"].entries[-1]
         sol = age.solve(starting_solution=state, calc_esoh=False, save_at_cycles=[1])
         state = sol.last_state
-        used = (state["Throughput capacity [A.h]"].entries[-1] - before) / 2 / NOMINAL
+        used = (state["Throughput capacity [A.h]"].entries[-1] - before) / 2 / NOMINAL * fast
         sol = check.solve(starting_solution=state, calc_esoh=False)
-        curves.append(curve(sol)); efc.append(efc[-1] + used); cycles.append(cycles[-1] + per_block)
+        curves.append(curve(sol)); efc.append(efc[-1] + used); cycles.append(cycles[-1] + per_block * fast)
         side.append(losses(sol))
         if log:
             log(efc[-1], curves[-1][0] / curves[0][0])

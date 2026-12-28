@@ -12,7 +12,8 @@ from pathlib import Path
 OUT = Path("data/sim/calibration")
 WAYS = [9, 55, 5, 10, 2]
 TRY = dict(A=dict(sei=30, plating=10, lam_n=40, lam_p=40), B=dict(sei=100, plating=10, lam_n=30, lam_p=30), C=dict(sei=100, plating=10, lam_n=5, lam_p=60),
-           D=dict(sei=200, plating=10, lam_n=10, lam_p=20), E=dict(sei=30, plating=100, lam_n=5, lam_p=30))
+           D=dict(sei=200, plating=10, lam_n=10, lam_p=20), E=dict(sei=30, plating=100, lam_n=5, lam_p=30), G=dict(sei=100, plating=10, lam_n=3, lam_p=100))
+GO_ON = "CG"         # A, B, D and E were dropped after two ways of use: A and B make fast discharge far too harmful, D and E far too gentle on fast charging
 
 
 def one(job):
@@ -47,7 +48,7 @@ if __name__ == "__main__":
     todo = list(jobs())
     if "show" not in sys.argv:
         with ProcessPoolExecutor(3, max_tasks_per_child=6) as pool:
-            for r in pool.map(one, [t[0] for t in todo]):
+            for r in pool.map(one, [t[0] for t in todo if t[0][0] in GO_ON]):
                 print(*r, flush=True)
     from learn.data import life
     for n in TRY:

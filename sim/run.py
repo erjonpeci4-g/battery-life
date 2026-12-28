@@ -3,8 +3,8 @@
 python sim/run.py            all of them, 3 at a time
 python sim/run.py pack       puts the finished ones into data/sim_cells.npz
 
-128 ways of using a battery (spread evenly by a Sobol sequence), four cells each, like the real data set.
-The four differ only in small random production differences. The middle of the ageing speeds (CENTRE) was set by hand
+128 ways of using a battery (spread evenly by a Sobol sequence), three cells each.
+The three differ only in small random production differences. The middle of the ageing speeds (CENTRE) was set by hand
 so that life at 30 °C falls in the range of the real DEVELOPMENT batteries. The real test batteries were never used for this.
 """
 import json, sys, time, warnings; sys.path.insert(0, ".")
@@ -15,9 +15,9 @@ from scipy.stats import qmc
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data/sim"
-SEED, WAYS, COPIES = 2026, 128, 4
+SEED, WAYS, COPIES = 2026, 128, 3
 LOW, HIGH = dict(charge_c=.3, discharge_c=.3, depth=.3, temp_c=10.), dict(charge_c=3., discharge_c=2.5, depth=1., temp_c=45.)
-CENTRE = dict(sei=30., plating=10., lam_n=40., lam_p=40., thick_n=1., thick_p=1.)
+CENTRE = dict(sei=100., plating=10., lam_n=5., lam_p=60., thick_n=1., thick_p=1.)
 SPREAD = dict(sei=.25, plating=.25, lam_n=.25, lam_p=.25, thick_n=.01, thick_p=.01)     # sigma of the log
 
 
