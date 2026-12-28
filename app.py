@@ -10,7 +10,7 @@ class Page(http.server.SimpleHTTPRequestHandler):
         name = self.path.split("?")[0]
         if name == "/":
             self.path = "/page.html"
-        elif name not in ("/data.json",):
+        elif name not in ("/data.json", "/rubik.woff"):
             return self.send_error(404)
         super().do_GET()
 

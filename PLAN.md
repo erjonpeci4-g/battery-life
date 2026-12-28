@@ -31,3 +31,12 @@ Tools: PyBaMM 26.12.1 (BSD 3-clause), LightGBM 4.7 (MIT), scikit-learn, NumPy, S
 - **PyBaMM**: single particle model with film growth, plating, cracking and loss of active material. "Film blocks the pores" is off: with ageing sped up it ended cells suddenly at one fixed film thickness, and this model has no liquid whose flow the pores could hinder.
 - **Published ageing speeds are far too slow** for this cheap real cell (2% loss in 700 charges), so they are multiplied. The factors were picked from a few tries on five DEVELOPMENT ways of use (`sim/calibrate.py`).
 - **Five times faster ageing** (`FAST`): every slow ageing rate times 5, so one simulated cycle stands for five. Checked against full simulations in `sim/check_fast.py`: life within 0.3%. An earlier version was 5% off because the check-ups were sped up too; fixed.
+
+## Where it stands (28 December 2026, 17:35). Go on from here
+Done: PyBaMM checks, real data table, faster ageing check, models chosen on development data (half trees, half ridge: 20.0% error after 100 full charges against 39.6% for the straight line, 5 grouped folds), new page design (claimed in DESIGNS.md).
+The test batteries have NOT been scored yet. `app/data.json` does not exist yet: the page was only tried with made-up placeholder numbers, which were removed.
+1. `python sim/run.py` was running (384 virtual batteries, resumable, `simrun.log`). When finished: `python sim/run.py pack`.
+2. `python learn/study.py dev`. Choose the model from that, write `results/settings.json` as {"model": "real only"} (or the winner), commit it, THEN `python learn/study.py test` once, then `python learn/repeat.py`.
+3. `python app/build.py`, look at the page at 1600 and 390 wide (new design not yet seen on phone width; `#say` leaves a gap on the right side at the top).
+4. Fill the @...@ marks in EXPLAIN.md. Write README.md, SKILLS.md, requirements.txt (pinned), handoff/ (portfolio.md, demo.json, shots at 1600x1000).
+5. `python make_zip.py`, try it from an empty folder, run the tests, commit, push. Delete data/raw (10 GB) only when nothing needs it any more.

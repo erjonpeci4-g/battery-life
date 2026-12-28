@@ -47,7 +47,7 @@ if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     todo = list(jobs())
     if "show" not in sys.argv:
-        with ProcessPoolExecutor(3, max_tasks_per_child=6) as pool:
+        with ProcessPoolExecutor(3) as pool:
             for r in pool.map(one, [t[0] for t in todo if t[0][0] in GO_ON]):
                 print(*r, flush=True)
     from learn.data import life

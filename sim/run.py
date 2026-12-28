@@ -8,7 +8,7 @@ The three differ only in small random production differences. The middle of the 
 so that life at 30 °C falls in the range of the real DEVELOPMENT batteries. The real test batteries were never used for this.
 """
 import json, sys, time, warnings; sys.path.insert(0, ".")
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 import numpy as np
 from scipy.stats import qmc
@@ -75,6 +75,9 @@ if __name__ == "__main__":
         pack(); sys.exit()
     todo = [c for c in plan() if not (OUT / f"{c['name']}.npz").exists()]
     print(len(todo), "to do", flush=True)
-    with ProcessPoolExecutor(3, max_tasks_per_child=8) as pool:
-        for i, (n, s, t) in enumerate(pool.map(one, todo), 1):
-            print(i, n, s, f"{t:.0f}s", flush=True)
+    done = 0
+    for i in range(0, len(todo), 48):            # fresh workers now and then (max_tasks_per_child hangs on Windows with Python 3.12)
+        with ProcessPoolExecutor(3) as pool:
+            for job in as_completed([pool.submit(one, c) for c in todo[i:i + 48]]):
+                done += 1
+                print(done, *job.result()[:2], f"{job.result()[2]:.0f}s", flush=True)
