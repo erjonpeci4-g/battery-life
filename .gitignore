@@ -1,0 +1,9 @@
+.venv*/
+__pycache__/
+data/raw/
+data/sim/
+dist/
+*.log
+*.tmp*
+.pytest_cache/
+tools_check/*.txt
