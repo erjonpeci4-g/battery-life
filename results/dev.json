@@ -1,0 +1,731 @@
+{
+ "windows": {
+  "0": {
+   "batteries": 192,
+   "methods": {
+    "middle life": {
+     "mape": 73.69,
+     "median": 28.92,
+     "mae": 216.86,
+     "rmse": 283.99,
+     "n": 192.0,
+     "mape_low": 72.94,
+     "mape_high": 74.36
+    },
+    "straight line": {
+     "mape": 73.69,
+     "median": 28.92,
+     "mae": 216.86,
+     "rmse": 283.99,
+     "n": 192.0,
+     "mape_low": 72.94,
+     "mape_high": 74.36
+    },
+    "simulated only": {
+     "mape": 56.39,
+     "median": 37.97,
+     "mae": 251.92,
+     "rmse": 327.92,
+     "n": 192.0,
+     "mape_low": 56.39,
+     "mape_high": 56.39
+    },
+    "way of use only": {
+     "mape": 39.62,
+     "median": 17.1,
+     "mae": 133.24,
+     "rmse": 176.24,
+     "n": 192.0,
+     "mape_low": 36.44,
+     "mape_high": 47.36
+    },
+    "ridge": {
+     "mape": 47.28,
+     "median": 25.86,
+     "mae": 193.69,
+     "rmse": 266.01,
+     "n": 192.0,
+     "mape_low": 44.12,
+     "mape_high": 55.61
+    },
+    "real only": {
+     "mape": 40.43,
+     "median": 20.41,
+     "mae": 144.11,
+     "rmse": 191.23,
+     "n": 192.0,
+     "mape_low": 36.9,
+     "mape_high": 48.62
+    },
+    "real only, trees": {
+     "mape": 39.62,
+     "median": 17.1,
+     "mae": 133.24,
+     "rmse": 176.24,
+     "n": 192.0,
+     "mape_low": 36.44,
+     "mape_high": 47.36
+    },
+    "real + simulator's guess": {
+     "mape": 39.8,
+     "median": 19.04,
+     "mae": 141.62,
+     "rmse": 190.38,
+     "n": 192.0,
+     "mape_low": 36.13,
+     "mape_high": 47.41
+    },
+    "simulator corrected by real": {
+     "mape": 41.58,
+     "median": 20.57,
+     "mae": 149.84,
+     "rmse": 199.35,
+     "n": 192.0,
+     "mape_low": 38.87,
+     "mape_high": 49.87
+    },
+    "one mixed set": {
+     "mape": 45.31,
+     "median": 20.46,
+     "mae": 150.15,
+     "rmse": 195.45,
+     "n": 192.0,
+     "mape_low": 41.88,
+     "mape_high": 48.46
+    }
+   }
+  },
+  "25": {
+   "batteries": 192,
+   "methods": {
+    "middle life": {
+     "mape": 73.69,
+     "median": 28.92,
+     "mae": 216.86,
+     "rmse": 283.99,
+     "n": 192.0,
+     "mape_low": 72.94,
+     "mape_high": 74.36
+    },
+    "straight line": {
+     "mape": 75.85,
+     "median": 30.33,
+     "mae": 226.96,
+     "rmse": 292.83,
+     "n": 192.0,
+     "mape_low": 75.23,
+     "mape_high": 76.34
+    },
+    "simulated only": {
+     "mape": 55.16,
+     "median": 37.39,
+     "mae": 248.96,
+     "rmse": 323.27,
+     "n": 192.0,
+     "mape_low": 55.16,
+     "mape_high": 55.16
+    },
+    "way of use only": {
+     "mape": 39.62,
+     "median": 17.1,
+     "mae": 133.24,
+     "rmse": 176.24,
+     "n": 192.0,
+     "mape_low": 36.44,
+     "mape_high": 47.36
+    },
+    "ridge": {
+     "mape": 49.45,
+     "median": 28.1,
+     "mae": 204.29,
+     "rmse": 278.45,
+     "n": 192.0,
+     "mape_low": 44.25,
+     "mape_high": 58.29
+    },
+    "real only": {
+     "mape": 41.68,
+     "median": 21.78,
+     "mae": 150.09,
+     "rmse": 195.37,
+     "n": 192.0,
+     "mape_low": 38.21,
+     "mape_high": 49.83
+    },
+    "real only, trees": {
+     "mape": 39.94,
+     "median": 17.88,
+     "mae": 134.96,
+     "rmse": 177.55,
+     "n": 192.0,
+     "mape_low": 36.75,
+     "mape_high": 46.24
+    },
+    "real + simulator's guess": {
+     "mape": 43.31,
+     "median": 21.22,
+     "mae": 151.35,
+     "rmse": 197.76,
+     "n": 192.0,
+     "mape_low": 41.06,
+     "mape_high": 50.45
+    },
+    "simulator corrected by real": {
+     "mape": 41.56,
+     "median": 20.57,
+     "mae": 152.78,
+     "rmse": 201.24,
+     "n": 192.0,
+     "mape_low": 37.88,
+     "mape_high": 49.33
+    },
+    "one mixed set": {
+     "mape": 45.48,
+     "median": 19.24,
+     "mae": 147.95,
+     "rmse": 193.64,
+     "n": 192.0,
+     "mape_low": 42.61,
+     "mape_high": 47.98
+    }
+   }
+  },
+  "50": {
+   "batteries": 188,
+   "methods": {
+    "middle life": {
+     "mape": 48.24,
+     "median": 28.05,
+     "mae": 210.92,
+     "rmse": 276.19,
+     "n": 188.0,
+     "mape_low": 47.62,
+     "mape_high": 49.24
+    },
+    "straight line": {
+     "mape": 59.7,
+     "median": 50.68,
+     "mae": 306.15,
+     "rmse": 368.53,
+     "n": 188.0,
+     "mape_low": 59.47,
+     "mape_high": 59.99
+    },
+    "simulated only": {
+     "mape": 46.37,
+     "median": 25.49,
+     "mae": 199.83,
+     "rmse": 251.29,
+     "n": 188.0,
+     "mape_low": 46.37,
+     "mape_high": 46.37
+    },
+    "way of use only": {
+     "mape": 27.58,
+     "median": 17.61,
+     "mae": 135.82,
+     "rmse": 179.06,
+     "n": 188.0,
+     "mape_low": 26.37,
+     "mape_high": 29.31
+    },
+    "ridge": {
+     "mape": 28.74,
+     "median": 20.19,
+     "mae": 145.53,
+     "rmse": 193.17,
+     "n": 188.0,
+     "mape_low": 26.91,
+     "mape_high": 31.13
+    },
+    "real only": {
+     "mape": 26.14,
+     "median": 17.62,
+     "mae": 126.98,
+     "rmse": 165.5,
+     "n": 188.0,
+     "mape_low": 24.61,
+     "mape_high": 29.61
+    },
+    "real only, trees": {
+     "mape": 27.72,
+     "median": 17.25,
+     "mae": 133.33,
+     "rmse": 180.65,
+     "n": 188.0,
+     "mape_low": 25.24,
+     "mape_high": 31.72
+    },
+    "real + simulator's guess": {
+     "mape": 26.32,
+     "median": 17.35,
+     "mae": 128.14,
+     "rmse": 167.21,
+     "n": 188.0,
+     "mape_low": 24.76,
+     "mape_high": 30.08
+    },
+    "simulator corrected by real": {
+     "mape": 28.28,
+     "median": 16.55,
+     "mae": 138.19,
+     "rmse": 191.04,
+     "n": 188.0,
+     "mape_low": 25.8,
+     "mape_high": 34.09
+    },
+    "one mixed set": {
+     "mape": 28.56,
+     "median": 17.29,
+     "mae": 139.53,
+     "rmse": 189.38,
+     "n": 188.0,
+     "mape_low": 26.49,
+     "mape_high": 33.06
+    }
+   }
+  },
+  "100": {
+   "batteries": 184,
+   "methods": {
+    "middle life": {
+     "mape": 35.73,
+     "median": 28.5,
+     "mae": 207.52,
+     "rmse": 272.22,
+     "n": 184.0,
+     "mape_low": 34.44,
+     "mape_high": 37.29
+    },
+    "straight line": {
+     "mape": 39.6,
+     "median": 36.29,
+     "mae": 247.31,
+     "rmse": 305.05,
+     "n": 184.0,
+     "mape_low": 39.6,
+     "mape_high": 39.61
+    },
+    "simulated only": {
+     "mape": 32.6,
+     "median": 23.88,
+     "mae": 179.0,
+     "rmse": 227.36,
+     "n": 184.0,
+     "mape_low": 32.6,
+     "mape_high": 32.6
+    },
+    "way of use only": {
+     "mape": 24.08,
+     "median": 18.51,
+     "mae": 139.36,
+     "rmse": 186.52,
+     "n": 184.0,
+     "mape_low": 22.88,
+     "mape_high": 25.18
+    },
+    "ridge": {
+     "mape": 20.11,
+     "median": 15.43,
+     "mae": 119.61,
+     "rmse": 166.79,
+     "n": 184.0,
+     "mape_low": 19.19,
+     "mape_high": 20.84
+    },
+    "real only": {
+     "mape": 20.03,
+     "median": 15.06,
+     "mae": 116.96,
+     "rmse": 157.62,
+     "n": 184.0,
+     "mape_low": 19.26,
+     "mape_high": 20.56
+    },
+    "real only, trees": {
+     "mape": 21.95,
+     "median": 16.57,
+     "mae": 126.3,
+     "rmse": 168.97,
+     "n": 184.0,
+     "mape_low": 20.92,
+     "mape_high": 23.33
+    },
+    "real + simulator's guess": {
+     "mape": 20.24,
+     "median": 14.79,
+     "mae": 118.64,
+     "rmse": 160.46,
+     "n": 184.0,
+     "mape_low": 19.27,
+     "mape_high": 21.15
+    },
+    "simulator corrected by real": {
+     "mape": 22.81,
+     "median": 17.27,
+     "mae": 133.92,
+     "rmse": 178.21,
+     "n": 184.0,
+     "mape_low": 21.92,
+     "mape_high": 23.41
+    },
+    "one mixed set": {
+     "mape": 22.72,
+     "median": 17.36,
+     "mae": 131.6,
+     "rmse": 175.08,
+     "n": 184.0,
+     "mape_low": 22.07,
+     "mape_high": 23.46
+    }
+   }
+  },
+  "150": {
+   "batteries": 184,
+   "methods": {
+    "middle life": {
+     "mape": 35.73,
+     "median": 28.5,
+     "mae": 207.52,
+     "rmse": 272.22,
+     "n": 184.0,
+     "mape_low": 34.44,
+     "mape_high": 37.29
+    },
+    "straight line": {
+     "mape": 32.16,
+     "median": 27.84,
+     "mae": 206.3,
+     "rmse": 264.51,
+     "n": 184.0,
+     "mape_low": 32.16,
+     "mape_high": 32.16
+    },
+    "simulated only": {
+     "mape": 26.53,
+     "median": 24.16,
+     "mae": 167.43,
+     "rmse": 221.31,
+     "n": 184.0,
+     "mape_low": 26.53,
+     "mape_high": 26.53
+    },
+    "way of use only": {
+     "mape": 24.08,
+     "median": 18.51,
+     "mae": 139.36,
+     "rmse": 186.52,
+     "n": 184.0,
+     "mape_low": 22.88,
+     "mape_high": 25.18
+    },
+    "ridge": {
+     "mape": 21.44,
+     "median": 15.48,
+     "mae": 130.24,
+     "rmse": 199.64,
+     "n": 184.0,
+     "mape_low": 19.84,
+     "mape_high": 23.51
+    },
+    "real only": {
+     "mape": 19.88,
+     "median": 13.6,
+     "mae": 117.21,
+     "rmse": 170.65,
+     "n": 184.0,
+     "mape_low": 18.66,
+     "mape_high": 20.84
+    },
+    "real only, trees": {
+     "mape": 20.71,
+     "median": 15.17,
+     "mae": 120.64,
+     "rmse": 165.67,
+     "n": 184.0,
+     "mape_low": 20.42,
+     "mape_high": 20.99
+    },
+    "real + simulator's guess": {
+     "mape": 19.88,
+     "median": 14.16,
+     "mae": 117.07,
+     "rmse": 169.27,
+     "n": 184.0,
+     "mape_low": 18.79,
+     "mape_high": 21.01
+    },
+    "simulator corrected by real": {
+     "mape": 20.02,
+     "median": 14.89,
+     "mae": 116.3,
+     "rmse": 160.87,
+     "n": 184.0,
+     "mape_low": 19.0,
+     "mape_high": 22.14
+    },
+    "one mixed set": {
+     "mape": 20.6,
+     "median": 15.36,
+     "mae": 121.51,
+     "rmse": 168.71,
+     "n": 184.0,
+     "mape_low": 19.98,
+     "mape_high": 21.1
+    }
+   }
+  },
+  "200": {
+   "batteries": 182,
+   "methods": {
+    "middle life": {
+     "mape": 33.63,
+     "median": 27.85,
+     "mae": 205.07,
+     "rmse": 269.41,
+     "n": 182.0,
+     "mape_low": 32.6,
+     "mape_high": 34.87
+    },
+    "straight line": {
+     "mape": 26.09,
+     "median": 23.56,
+     "mae": 164.59,
+     "rmse": 211.6,
+     "n": 182.0,
+     "mape_low": 26.09,
+     "mape_high": 26.09
+    },
+    "simulated only": {
+     "mape": 22.17,
+     "median": 20.37,
+     "mae": 156.54,
+     "rmse": 215.46,
+     "n": 182.0,
+     "mape_low": 22.17,
+     "mape_high": 22.17
+    },
+    "way of use only": {
+     "mape": 22.49,
+     "median": 17.73,
+     "mae": 136.36,
+     "rmse": 184.65,
+     "n": 182.0,
+     "mape_low": 21.38,
+     "mape_high": 22.97
+    },
+    "ridge": {
+     "mape": 16.82,
+     "median": 13.01,
+     "mae": 104.62,
+     "rmse": 147.66,
+     "n": 182.0,
+     "mape_low": 16.44,
+     "mape_high": 17.21
+    },
+    "real only": {
+     "mape": 16.6,
+     "median": 13.54,
+     "mae": 102.24,
+     "rmse": 137.66,
+     "n": 182.0,
+     "mape_low": 16.19,
+     "mape_high": 17.1
+    },
+    "real only, trees": {
+     "mape": 17.81,
+     "median": 13.8,
+     "mae": 108.47,
+     "rmse": 149.27,
+     "n": 182.0,
+     "mape_low": 16.67,
+     "mape_high": 18.77
+    },
+    "real + simulator's guess": {
+     "mape": 16.92,
+     "median": 13.62,
+     "mae": 104.86,
+     "rmse": 143.34,
+     "n": 182.0,
+     "mape_low": 16.34,
+     "mape_high": 17.41
+    },
+    "simulator corrected by real": {
+     "mape": 18.22,
+     "median": 14.71,
+     "mae": 117.35,
+     "rmse": 164.8,
+     "n": 182.0,
+     "mape_low": 17.66,
+     "mape_high": 19.45
+    },
+    "one mixed set": {
+     "mape": 18.59,
+     "median": 15.24,
+     "mae": 114.98,
+     "rmse": 156.43,
+     "n": 182.0,
+     "mape_low": 18.02,
+     "mape_high": 19.11
+    }
+   }
+  }
+ },
+ "few": {
+  "3": {
+   "real only": {
+    "mape": 30.6,
+    "better_in": 0,
+    "of": 15
+   },
+   "real only, trees": {
+    "mape": 33.62,
+    "better_in": 1,
+    "of": 15
+   },
+   "real + simulator's guess": {
+    "mape": 33.67,
+    "better_in": 7,
+    "of": 15
+   },
+   "simulator corrected by real": {
+    "mape": 32.61,
+    "better_in": 4,
+    "of": 15
+   },
+   "one mixed set": {
+    "mape": 30.81,
+    "better_in": 5,
+    "of": 15
+   }
+  },
+  "5": {
+   "real only": {
+    "mape": 28.83,
+    "better_in": 0,
+    "of": 15
+   },
+   "real only, trees": {
+    "mape": 31.71,
+    "better_in": 1,
+    "of": 15
+   },
+   "real + simulator's guess": {
+    "mape": 28.85,
+    "better_in": 5,
+    "of": 15
+   },
+   "simulator corrected by real": {
+    "mape": 41.31,
+    "better_in": 2,
+    "of": 15
+   },
+   "one mixed set": {
+    "mape": 29.16,
+    "better_in": 7,
+    "of": 15
+   }
+  },
+  "10": {
+   "real only": {
+    "mape": 23.5,
+    "better_in": 0,
+    "of": 15
+   },
+   "real only, trees": {
+    "mape": 25.03,
+    "better_in": 2,
+    "of": 15
+   },
+   "real + simulator's guess": {
+    "mape": 23.66,
+    "better_in": 6,
+    "of": 15
+   },
+   "simulator corrected by real": {
+    "mape": 26.18,
+    "better_in": 3,
+    "of": 15
+   },
+   "one mixed set": {
+    "mape": 24.86,
+    "better_in": 3,
+    "of": 15
+   }
+  },
+  "20": {
+   "real only": {
+    "mape": 20.47,
+    "better_in": 0,
+    "of": 15
+   },
+   "real only, trees": {
+    "mape": 22.7,
+    "better_in": 2,
+    "of": 15
+   },
+   "real + simulator's guess": {
+    "mape": 20.57,
+    "better_in": 3,
+    "of": 15
+   },
+   "simulator corrected by real": {
+    "mape": 24.88,
+    "better_in": 0,
+    "of": 15
+   },
+   "one mixed set": {
+    "mape": 24.6,
+    "better_in": 2,
+    "of": 15
+   }
+  }
+ },
+ "leakage": {
+  "random_batteries": {
+   "mape": 17.51,
+   "median": 13.45,
+   "mae": 105.59,
+   "rmse": 145.8,
+   "n": 184.0,
+   "mape_low": 17.17,
+   "mape_high": 17.84
+  },
+  "new_ways": {
+   "mape": 20.03,
+   "median": 15.06,
+   "mae": 116.96,
+   "rmse": 157.62,
+   "n": 184.0,
+   "mape_low": 19.26,
+   "mape_high": 20.56
+  },
+  "row_random": {
+   "mape": 16.16,
+   "median": 10.6,
+   "mae": 45.03,
+   "rmse": 65.87,
+   "n": 2178.0,
+   "mape_low": 16.02,
+   "mape_high": 16.28
+  },
+  "row_new_battery": {
+   "mape": 28.68,
+   "median": 21.77,
+   "mae": 96.59,
+   "rmse": 141.88,
+   "n": 2178.0,
+   "mape_low": 28.14,
+   "mape_high": 29.63
+  },
+  "row_new_way": {
+   "mape": 30.4,
+   "median": 23.92,
+   "mae": 105.4,
+   "rmse": 151.59,
+   "n": 2178.0,
+   "mape_low": 30.02,
+   "mape_high": 30.87
+  }
+ }
+}
