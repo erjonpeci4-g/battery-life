@@ -1,0 +1,4148 @@
+{
+ "0": {
+  "batteries": 59,
+  "ways": 15,
+  "methods": {
+   "middle life": {
+    "mape": 62.38,
+    "median": 43.13,
+    "mae": 339.08,
+    "rmse": 423.68,
+    "n": 59,
+    "mape_90": [
+     37.5,
+     90.7
+    ]
+   },
+   "straight line": {
+    "mape": 62.38,
+    "median": 43.13,
+    "mae": 339.08,
+    "rmse": 423.68,
+    "n": 59,
+    "mape_90": [
+     37.5,
+     90.7
+    ]
+   },
+   "way of use only": {
+    "mape": 30.0,
+    "median": 17.43,
+    "mae": 155.79,
+    "rmse": 196.45,
+    "n": 59,
+    "mape_90": [
+     17.9,
+     46.2
+    ]
+   },
+   "simulated only": {
+    "mape": 59.63,
+    "median": 59.88,
+    "mae": 440.34,
+    "rmse": 546.24,
+    "n": 59,
+    "mape_90": [
+     48.9,
+     69.0
+    ]
+   },
+   "final model": {
+    "mape": 28.9,
+    "median": 20.25,
+    "mae": 165.1,
+    "rmse": 207.64,
+    "n": 59,
+    "mape_90": [
+     19.0,
+     44.4
+    ]
+   },
+   "real only, trees": {
+    "mape": 30.0,
+    "median": 17.43,
+    "mae": 155.79,
+    "rmse": 196.45,
+    "n": 59,
+    "mape_90": [
+     17.9,
+     46.2
+    ]
+   },
+   "real + simulator's guess": {
+    "mape": 30.99,
+    "median": 18.04,
+    "mae": 168.65,
+    "rmse": 219.43,
+    "n": 59,
+    "mape_90": [
+     18.5,
+     50.5
+    ]
+   },
+   "simulator corrected by real": {
+    "mape": 29.77,
+    "median": 19.01,
+    "mae": 177.86,
+    "rmse": 233.47,
+    "n": 59,
+    "mape_90": [
+     20.4,
+     41.5
+    ]
+   },
+   "one mixed set": {
+    "mape": 31.03,
+    "median": 20.99,
+    "mae": 177.6,
+    "rmse": 223.14,
+    "n": 59,
+    "mape_90": [
+     20.4,
+     45.2
+    ]
+   }
+  },
+  "gain_over_line_90": [
+   17.3,
+   52.9
+  ],
+  "range": {
+   "promised": 0.8,
+   "held": 0.814,
+   "factor": 1.5
+  },
+  "each": [
+   {
+    "name": "G13C1",
+    "way": 13,
+    "life": 251,
+    "line": 563,
+    "said": 281,
+    "low": 187,
+    "high": 421,
+    "inside": true
+   },
+   {
+    "name": "G13C2",
+    "way": 13,
+    "life": 523,
+    "line": 563,
+    "said": 270,
+    "low": 180,
+    "high": 405,
+    "inside": false
+   },
+   {
+    "name": "G13C3",
+    "way": 13,
+    "life": 411,
+    "line": 563,
+    "said": 271,
+    "low": 180,
+    "high": 406,
+    "inside": false
+   },
+   {
+    "name": "G13C4",
+    "way": 13,
+    "life": 343,
+    "line": 563,
+    "said": 271,
+    "low": 181,
+    "high": 407,
+    "inside": true
+   },
+   {
+    "name": "G18C1",
+    "way": 18,
+    "life": 1022,
+    "line": 563,
+    "said": 569,
+    "low": 380,
+    "high": 854,
+    "inside": false
+   },
+   {
+    "name": "G18C2",
+    "way": 18,
+    "life": 629,
+    "line": 563,
+    "said": 553,
+    "low": 369,
+    "high": 830,
+    "inside": true
+   },
+   {
+    "name": "G18C3",
+    "way": 18,
+    "life": 595,
+    "line": 563,
+    "said": 554,
+    "low": 369,
+    "high": 831,
+    "inside": true
+   },
+   {
+    "name": "G18C4",
+    "way": 18,
+    "life": 512,
+    "line": 563,
+    "said": 553,
+    "low": 369,
+    "high": 829,
+    "inside": true
+   },
+   {
+    "name": "G19C1",
+    "way": 19,
+    "life": 257,
+    "line": 563,
+    "said": 160,
+    "low": 107,
+    "high": 241,
+    "inside": false
+   },
+   {
+    "name": "G19C2",
+    "way": 19,
+    "life": 164,
+    "line": 563,
+    "said": 153,
+    "low": 102,
+    "high": 229,
+    "inside": true
+   },
+   {
+    "name": "G19C3",
+    "way": 19,
+    "life": 388,
+    "line": 563,
+    "said": 159,
+    "low": 106,
+    "high": 239,
+    "inside": false
+   },
+   {
+    "name": "G19C4",
+    "way": 19,
+    "life": 117,
+    "line": 563,
+    "said": 159,
+    "low": 106,
+    "high": 238,
+    "inside": true
+   },
+   {
+    "name": "G20C1",
+    "way": 20,
+    "life": 282,
+    "line": 563,
+    "said": 418,
+    "low": 278,
+    "high": 626,
+    "inside": true
+   },
+   {
+    "name": "G20C2",
+    "way": 20,
+    "life": 325,
+    "line": 563,
+    "said": 417,
+    "low": 278,
+    "high": 625,
+    "inside": true
+   },
+   {
+    "name": "G20C3",
+    "way": 20,
+    "life": 362,
+    "line": 563,
+    "said": 417,
+    "low": 278,
+    "high": 626,
+    "inside": true
+   },
+   {
+    "name": "G20C4",
+    "way": 20,
+    "life": 489,
+    "line": 563,
+    "said": 416,
+    "low": 277,
+    "high": 624,
+    "inside": true
+   },
+   {
+    "name": "G37C1",
+    "way": 37,
+    "life": 540,
+    "line": 563,
+    "said": 409,
+    "low": 273,
+    "high": 614,
+    "inside": true
+   },
+   {
+    "name": "G37C2",
+    "way": 37,
+    "life": 553,
+    "line": 563,
+    "said": 410,
+    "low": 274,
+    "high": 615,
+    "inside": true
+   },
+   {
+    "name": "G37C3",
+    "way": 37,
+    "life": 506,
+    "line": 563,
+    "said": 405,
+    "low": 270,
+    "high": 607,
+    "inside": true
+   },
+   {
+    "name": "G37C4",
+    "way": 37,
+    "life": 423,
+    "line": 563,
+    "said": 410,
+    "low": 273,
+    "high": 615,
+    "inside": true
+   },
+   {
+    "name": "G43C1",
+    "way": 43,
+    "life": 1153,
+    "line": 563,
+    "said": 879,
+    "low": 586,
+    "high": 1318,
+    "inside": true
+   },
+   {
+    "name": "G43C2",
+    "way": 43,
+    "life": 1060,
+    "line": 563,
+    "said": 879,
+    "low": 586,
+    "high": 1318,
+    "inside": true
+   },
+   {
+    "name": "G43C3",
+    "way": 43,
+    "life": 1184,
+    "line": 563,
+    "said": 924,
+    "low": 616,
+    "high": 1386,
+    "inside": true
+   },
+   {
+    "name": "G43C4",
+    "way": 43,
+    "life": 1059,
+    "line": 563,
+    "said": 879,
+    "low": 586,
+    "high": 1318,
+    "inside": true
+   },
+   {
+    "name": "G45C1",
+    "way": 45,
+    "life": 509,
+    "line": 563,
+    "said": 574,
+    "low": 382,
+    "high": 860,
+    "inside": true
+   },
+   {
+    "name": "G45C2",
+    "way": 45,
+    "life": 442,
+    "line": 563,
+    "said": 566,
+    "low": 377,
+    "high": 849,
+    "inside": true
+   },
+   {
+    "name": "G45C3",
+    "way": 45,
+    "life": 464,
+    "line": 563,
+    "said": 568,
+    "low": 379,
+    "high": 852,
+    "inside": true
+   },
+   {
+    "name": "G45C4",
+    "way": 45,
+    "life": 556,
+    "line": 563,
+    "said": 572,
+    "low": 382,
+    "high": 858,
+    "inside": true
+   },
+   {
+    "name": "G4C1",
+    "way": 4,
+    "life": 851,
+    "line": 563,
+    "said": 810,
+    "low": 540,
+    "high": 1216,
+    "inside": true
+   },
+   {
+    "name": "G4C2",
+    "way": 4,
+    "life": 872,
+    "line": 563,
+    "said": 802,
+    "low": 535,
+    "high": 1203,
+    "inside": true
+   },
+   {
+    "name": "G4C3",
+    "way": 4,
+    "life": 963,
+    "line": 563,
+    "said": 801,
+    "low": 534,
+    "high": 1201,
+    "inside": true
+   },
+   {
+    "name": "G4C4",
+    "way": 4,
+    "life": 747,
+    "line": 563,
+    "said": 757,
+    "low": 504,
+    "high": 1135,
+    "inside": true
+   },
+   {
+    "name": "G50C1",
+    "way": 50,
+    "life": 983,
+    "line": 563,
+    "said": 785,
+    "low": 523,
+    "high": 1177,
+    "inside": true
+   },
+   {
+    "name": "G50C2",
+    "way": 50,
+    "life": 712,
+    "line": 563,
+    "said": 785,
+    "low": 523,
+    "high": 1177,
+    "inside": true
+   },
+   {
+    "name": "G50C3",
+    "way": 50,
+    "life": 1209,
+    "line": 563,
+    "said": 766,
+    "low": 511,
+    "high": 1149,
+    "inside": false
+   },
+   {
+    "name": "G50C4",
+    "way": 50,
+    "life": 970,
+    "line": 563,
+    "said": 766,
+    "low": 511,
+    "high": 1149,
+    "inside": true
+   },
+   {
+    "name": "G53C1",
+    "way": 53,
+    "life": 131,
+    "line": 563,
+    "said": 386,
+    "low": 257,
+    "high": 579,
+    "inside": false
+   },
+   {
+    "name": "G53C2",
+    "way": 53,
+    "life": 147,
+    "line": 563,
+    "said": 386,
+    "low": 258,
+    "high": 579,
+    "inside": false
+   },
+   {
+    "name": "G53C3",
+    "way": 53,
+    "life": 144,
+    "line": 563,
+    "said": 386,
+    "low": 257,
+    "high": 579,
+    "inside": false
+   },
+   {
+    "name": "G53C4",
+    "way": 53,
+    "life": 476,
+    "line": 563,
+    "said": 335,
+    "low": 223,
+    "high": 502,
+    "inside": true
+   },
+   {
+    "name": "G56C1",
+    "way": 56,
+    "life": 824,
+    "line": 563,
+    "said": 617,
+    "low": 412,
+    "high": 926,
+    "inside": true
+   },
+   {
+    "name": "G56C2",
+    "way": 56,
+    "life": 785,
+    "line": 563,
+    "said": 619,
+    "low": 412,
+    "high": 928,
+    "inside": true
+   },
+   {
+    "name": "G56C3",
+    "way": 56,
+    "life": 681,
+    "line": 563,
+    "said": 620,
+    "low": 414,
+    "high": 930,
+    "inside": true
+   },
+   {
+    "name": "G56C4",
+    "way": 56,
+    "life": 637,
+    "line": 563,
+    "said": 623,
+    "low": 415,
+    "high": 934,
+    "inside": true
+   },
+   {
+    "name": "G57C1",
+    "way": 57,
+    "life": 1461,
+    "line": 563,
+    "said": 1070,
+    "low": 713,
+    "high": 1604,
+    "inside": true
+   },
+   {
+    "name": "G57C2",
+    "way": 57,
+    "life": 1550,
+    "line": 563,
+    "said": 1071,
+    "low": 714,
+    "high": 1607,
+    "inside": true
+   },
+   {
+    "name": "G57C3",
+    "way": 57,
+    "life": 1228,
+    "line": 563,
+    "said": 1070,
+    "low": 713,
+    "high": 1605,
+    "inside": true
+   },
+   {
+    "name": "G57C4",
+    "way": 57,
+    "life": 1291,
+    "line": 563,
+    "said": 1071,
+    "low": 714,
+    "high": 1606,
+    "inside": true
+   },
+   {
+    "name": "G59C1",
+    "way": 59,
+    "life": 1375,
+    "line": 563,
+    "said": 1068,
+    "low": 712,
+    "high": 1602,
+    "inside": true
+   },
+   {
+    "name": "G59C2",
+    "way": 59,
+    "life": 1347,
+    "line": 563,
+    "said": 1074,
+    "low": 716,
+    "high": 1611,
+    "inside": true
+   },
+   {
+    "name": "G59C3",
+    "way": 59,
+    "life": 1181,
+    "line": 563,
+    "said": 1073,
+    "low": 716,
+    "high": 1610,
+    "inside": true
+   },
+   {
+    "name": "G59C4",
+    "way": 59,
+    "life": 1170,
+    "line": 563,
+    "said": 1080,
+    "low": 720,
+    "high": 1619,
+    "inside": true
+   },
+   {
+    "name": "G61C2",
+    "way": 61,
+    "life": 774,
+    "line": 563,
+    "said": 657,
+    "low": 438,
+    "high": 985,
+    "inside": true
+   },
+   {
+    "name": "G61C3",
+    "way": 61,
+    "life": 485,
+    "line": 563,
+    "said": 651,
+    "low": 434,
+    "high": 977,
+    "inside": true
+   },
+   {
+    "name": "G61C4",
+    "way": 61,
+    "life": 774,
+    "line": 563,
+    "said": 655,
+    "low": 437,
+    "high": 982,
+    "inside": true
+   },
+   {
+    "name": "G6C1",
+    "way": 6,
+    "life": 1024,
+    "line": 563,
+    "said": 842,
+    "low": 561,
+    "high": 1263,
+    "inside": true
+   },
+   {
+    "name": "G6C2",
+    "way": 6,
+    "life": 1288,
+    "line": 563,
+    "said": 842,
+    "low": 561,
+    "high": 1263,
+    "inside": false
+   },
+   {
+    "name": "G6C3",
+    "way": 6,
+    "life": 1361,
+    "line": 563,
+    "said": 812,
+    "low": 541,
+    "high": 1218,
+    "inside": false
+   },
+   {
+    "name": "G6C4",
+    "way": 6,
+    "life": 990,
+    "line": 563,
+    "said": 808,
+    "low": 539,
+    "high": 1213,
+    "inside": true
+   }
+  ]
+ },
+ "25": {
+  "batteries": 59,
+  "ways": 15,
+  "methods": {
+   "middle life": {
+    "mape": 62.38,
+    "median": 43.13,
+    "mae": 339.08,
+    "rmse": 423.68,
+    "n": 59,
+    "mape_90": [
+     37.5,
+     90.7
+    ]
+   },
+   "straight line": {
+    "mape": 79.9,
+    "median": 46.86,
+    "mae": 418.82,
+    "rmse": 508.87,
+    "n": 59,
+    "mape_90": [
+     50.7,
+     111.0
+    ]
+   },
+   "way of use only": {
+    "mape": 30.0,
+    "median": 17.43,
+    "mae": 155.79,
+    "rmse": 196.45,
+    "n": 59,
+    "mape_90": [
+     17.9,
+     46.2
+    ]
+   },
+   "simulated only": {
+    "mape": 64.76,
+    "median": 63.21,
+    "mae": 463.49,
+    "rmse": 564.87,
+    "n": 59,
+    "mape_90": [
+     52.2,
+     76.8
+    ]
+   },
+   "final model": {
+    "mape": 27.78,
+    "median": 19.64,
+    "mae": 147.74,
+    "rmse": 183.32,
+    "n": 59,
+    "mape_90": [
+     18.1,
+     41.5
+    ]
+   },
+   "real only, trees": {
+    "mape": 29.34,
+    "median": 15.87,
+    "mae": 144.39,
+    "rmse": 178.26,
+    "n": 59,
+    "mape_90": [
+     17.7,
+     43.7
+    ]
+   },
+   "real + simulator's guess": {
+    "mape": 28.05,
+    "median": 17.19,
+    "mae": 144.5,
+    "rmse": 178.17,
+    "n": 59,
+    "mape_90": [
+     17.8,
+     43.7
+    ]
+   },
+   "simulator corrected by real": {
+    "mape": 32.88,
+    "median": 23.87,
+    "mae": 186.02,
+    "rmse": 232.28,
+    "n": 59,
+    "mape_90": [
+     22.8,
+     44.2
+    ]
+   },
+   "one mixed set": {
+    "mape": 31.93,
+    "median": 21.95,
+    "mae": 173.02,
+    "rmse": 216.3,
+    "n": 59,
+    "mape_90": [
+     20.1,
+     47.1
+    ]
+   }
+  },
+  "gain_over_line_90": [
+   30.4,
+   77.1
+  ],
+  "range": {
+   "promised": 0.8,
+   "held": 0.814,
+   "factor": 1.506
+  },
+  "each": [
+   {
+    "name": "G13C1",
+    "way": 13,
+    "life": 251,
+    "line": 563,
+    "said": 293,
+    "low": 195,
+    "high": 441,
+    "inside": true
+   },
+   {
+    "name": "G13C2",
+    "way": 13,
+    "life": 523,
+    "line": 563,
+    "said": 268,
+    "low": 178,
+    "high": 404,
+    "inside": false
+   },
+   {
+    "name": "G13C3",
+    "way": 13,
+    "life": 411,
+    "line": 563,
+    "said": 269,
+    "low": 178,
+    "high": 405,
+    "inside": false
+   },
+   {
+    "name": "G13C4",
+    "way": 13,
+    "life": 343,
+    "line": 563,
+    "said": 270,
+    "low": 179,
+    "high": 406,
+    "inside": true
+   },
+   {
+    "name": "G18C1",
+    "way": 18,
+    "life": 1022,
+    "line": 563,
+    "said": 584,
+    "low": 388,
+    "high": 879,
+    "inside": false
+   },
+   {
+    "name": "G18C2",
+    "way": 18,
+    "life": 629,
+    "line": 563,
+    "said": 565,
+    "low": 376,
+    "high": 852,
+    "inside": true
+   },
+   {
+    "name": "G18C3",
+    "way": 18,
+    "life": 595,
+    "line": 563,
+    "said": 567,
+    "low": 376,
+    "high": 853,
+    "inside": true
+   },
+   {
+    "name": "G18C4",
+    "way": 18,
+    "life": 512,
+    "line": 563,
+    "said": 564,
+    "low": 375,
+    "high": 850,
+    "inside": true
+   },
+   {
+    "name": "G19C1",
+    "way": 19,
+    "life": 257,
+    "line": 563,
+    "said": 161,
+    "low": 107,
+    "high": 242,
+    "inside": false
+   },
+   {
+    "name": "G19C2",
+    "way": 19,
+    "life": 164,
+    "line": 563,
+    "said": 150,
+    "low": 100,
+    "high": 226,
+    "inside": true
+   },
+   {
+    "name": "G19C3",
+    "way": 19,
+    "life": 388,
+    "line": 563,
+    "said": 159,
+    "low": 106,
+    "high": 240,
+    "inside": false
+   },
+   {
+    "name": "G19C4",
+    "way": 19,
+    "life": 117,
+    "line": 563,
+    "said": 158,
+    "low": 105,
+    "high": 239,
+    "inside": true
+   },
+   {
+    "name": "G20C1",
+    "way": 20,
+    "life": 282,
+    "line": 644,
+    "said": 485,
+    "low": 322,
+    "high": 730,
+    "inside": false
+   },
+   {
+    "name": "G20C2",
+    "way": 20,
+    "life": 325,
+    "line": 1377,
+    "said": 479,
+    "low": 318,
+    "high": 721,
+    "inside": true
+   },
+   {
+    "name": "G20C3",
+    "way": 20,
+    "life": 362,
+    "line": 432,
+    "said": 443,
+    "low": 294,
+    "high": 667,
+    "inside": true
+   },
+   {
+    "name": "G20C4",
+    "way": 20,
+    "life": 489,
+    "line": 1179,
+    "said": 469,
+    "low": 312,
+    "high": 707,
+    "inside": true
+   },
+   {
+    "name": "G37C1",
+    "way": 37,
+    "life": 540,
+    "line": 1414,
+    "said": 221,
+    "low": 147,
+    "high": 332,
+    "inside": false
+   },
+   {
+    "name": "G37C2",
+    "way": 37,
+    "life": 553,
+    "line": 1414,
+    "said": 486,
+    "low": 323,
+    "high": 732,
+    "inside": true
+   },
+   {
+    "name": "G37C3",
+    "way": 37,
+    "life": 506,
+    "line": 1333,
+    "said": 520,
+    "low": 345,
+    "high": 783,
+    "inside": true
+   },
+   {
+    "name": "G37C4",
+    "way": 37,
+    "life": 423,
+    "line": 1414,
+    "said": 513,
+    "low": 341,
+    "high": 773,
+    "inside": true
+   },
+   {
+    "name": "G43C1",
+    "way": 43,
+    "life": 1153,
+    "line": 563,
+    "said": 881,
+    "low": 585,
+    "high": 1327,
+    "inside": true
+   },
+   {
+    "name": "G43C2",
+    "way": 43,
+    "life": 1060,
+    "line": 563,
+    "said": 881,
+    "low": 585,
+    "high": 1327,
+    "inside": true
+   },
+   {
+    "name": "G43C3",
+    "way": 43,
+    "life": 1184,
+    "line": 563,
+    "said": 942,
+    "low": 626,
+    "high": 1419,
+    "inside": true
+   },
+   {
+    "name": "G43C4",
+    "way": 43,
+    "life": 1059,
+    "line": 563,
+    "said": 881,
+    "low": 585,
+    "high": 1327,
+    "inside": true
+   },
+   {
+    "name": "G45C1",
+    "way": 45,
+    "life": 509,
+    "line": 563,
+    "said": 563,
+    "low": 374,
+    "high": 848,
+    "inside": true
+   },
+   {
+    "name": "G45C2",
+    "way": 45,
+    "life": 442,
+    "line": 563,
+    "said": 555,
+    "low": 368,
+    "high": 835,
+    "inside": true
+   },
+   {
+    "name": "G45C3",
+    "way": 45,
+    "life": 464,
+    "line": 563,
+    "said": 558,
+    "low": 371,
+    "high": 841,
+    "inside": true
+   },
+   {
+    "name": "G45C4",
+    "way": 45,
+    "life": 556,
+    "line": 563,
+    "said": 562,
+    "low": 373,
+    "high": 846,
+    "inside": true
+   },
+   {
+    "name": "G4C1",
+    "way": 4,
+    "life": 851,
+    "line": 563,
+    "said": 781,
+    "low": 519,
+    "high": 1176,
+    "inside": true
+   },
+   {
+    "name": "G4C2",
+    "way": 4,
+    "life": 872,
+    "line": 563,
+    "said": 766,
+    "low": 508,
+    "high": 1153,
+    "inside": true
+   },
+   {
+    "name": "G4C3",
+    "way": 4,
+    "life": 963,
+    "line": 563,
+    "said": 764,
+    "low": 507,
+    "high": 1150,
+    "inside": true
+   },
+   {
+    "name": "G4C4",
+    "way": 4,
+    "life": 747,
+    "line": 563,
+    "said": 721,
+    "low": 479,
+    "high": 1086,
+    "inside": true
+   },
+   {
+    "name": "G50C1",
+    "way": 50,
+    "life": 983,
+    "line": 563,
+    "said": 885,
+    "low": 588,
+    "high": 1333,
+    "inside": true
+   },
+   {
+    "name": "G50C2",
+    "way": 50,
+    "life": 712,
+    "line": 563,
+    "said": 885,
+    "low": 588,
+    "high": 1333,
+    "inside": true
+   },
+   {
+    "name": "G50C3",
+    "way": 50,
+    "life": 1209,
+    "line": 563,
+    "said": 909,
+    "low": 604,
+    "high": 1369,
+    "inside": true
+   },
+   {
+    "name": "G50C4",
+    "way": 50,
+    "life": 970,
+    "line": 563,
+    "said": 893,
+    "low": 593,
+    "high": 1344,
+    "inside": true
+   },
+   {
+    "name": "G53C1",
+    "way": 53,
+    "life": 131,
+    "line": 563,
+    "said": 365,
+    "low": 242,
+    "high": 549,
+    "inside": false
+   },
+   {
+    "name": "G53C2",
+    "way": 53,
+    "life": 147,
+    "line": 563,
+    "said": 365,
+    "low": 242,
+    "high": 549,
+    "inside": false
+   },
+   {
+    "name": "G53C3",
+    "way": 53,
+    "life": 144,
+    "line": 563,
+    "said": 364,
+    "low": 242,
+    "high": 549,
+    "inside": false
+   },
+   {
+    "name": "G53C4",
+    "way": 53,
+    "life": 476,
+    "line": 563,
+    "said": 324,
+    "low": 215,
+    "high": 487,
+    "inside": true
+   },
+   {
+    "name": "G56C1",
+    "way": 56,
+    "life": 824,
+    "line": 563,
+    "said": 598,
+    "low": 397,
+    "high": 900,
+    "inside": true
+   },
+   {
+    "name": "G56C2",
+    "way": 56,
+    "life": 785,
+    "line": 563,
+    "said": 599,
+    "low": 398,
+    "high": 902,
+    "inside": true
+   },
+   {
+    "name": "G56C3",
+    "way": 56,
+    "life": 681,
+    "line": 563,
+    "said": 601,
+    "low": 399,
+    "high": 905,
+    "inside": true
+   },
+   {
+    "name": "G56C4",
+    "way": 56,
+    "life": 637,
+    "line": 563,
+    "said": 604,
+    "low": 401,
+    "high": 909,
+    "inside": true
+   },
+   {
+    "name": "G57C1",
+    "way": 57,
+    "life": 1461,
+    "line": 563,
+    "said": 1213,
+    "low": 805,
+    "high": 1826,
+    "inside": true
+   },
+   {
+    "name": "G57C2",
+    "way": 57,
+    "life": 1550,
+    "line": 563,
+    "said": 1235,
+    "low": 820,
+    "high": 1860,
+    "inside": true
+   },
+   {
+    "name": "G57C3",
+    "way": 57,
+    "life": 1228,
+    "line": 563,
+    "said": 1217,
+    "low": 808,
+    "high": 1832,
+    "inside": true
+   },
+   {
+    "name": "G57C4",
+    "way": 57,
+    "life": 1291,
+    "line": 563,
+    "said": 1225,
+    "low": 813,
+    "high": 1844,
+    "inside": true
+   },
+   {
+    "name": "G59C1",
+    "way": 59,
+    "life": 1375,
+    "line": 563,
+    "said": 1105,
+    "low": 734,
+    "high": 1664,
+    "inside": true
+   },
+   {
+    "name": "G59C2",
+    "way": 59,
+    "life": 1347,
+    "line": 563,
+    "said": 1114,
+    "low": 740,
+    "high": 1678,
+    "inside": true
+   },
+   {
+    "name": "G59C3",
+    "way": 59,
+    "life": 1181,
+    "line": 563,
+    "said": 1113,
+    "low": 739,
+    "high": 1675,
+    "inside": true
+   },
+   {
+    "name": "G59C4",
+    "way": 59,
+    "life": 1170,
+    "line": 563,
+    "said": 1123,
+    "low": 746,
+    "high": 1691,
+    "inside": true
+   },
+   {
+    "name": "G61C2",
+    "way": 61,
+    "life": 774,
+    "line": 563,
+    "said": 647,
+    "low": 430,
+    "high": 975,
+    "inside": true
+   },
+   {
+    "name": "G61C3",
+    "way": 61,
+    "life": 485,
+    "line": 563,
+    "said": 641,
+    "low": 426,
+    "high": 966,
+    "inside": true
+   },
+   {
+    "name": "G61C4",
+    "way": 61,
+    "life": 774,
+    "line": 563,
+    "said": 645,
+    "low": 428,
+    "high": 972,
+    "inside": true
+   },
+   {
+    "name": "G6C1",
+    "way": 6,
+    "life": 1024,
+    "line": 563,
+    "said": 916,
+    "low": 608,
+    "high": 1380,
+    "inside": true
+   },
+   {
+    "name": "G6C2",
+    "way": 6,
+    "life": 1288,
+    "line": 563,
+    "said": 916,
+    "low": 608,
+    "high": 1379,
+    "inside": true
+   },
+   {
+    "name": "G6C3",
+    "way": 6,
+    "life": 1361,
+    "line": 563,
+    "said": 869,
+    "low": 577,
+    "high": 1309,
+    "inside": false
+   },
+   {
+    "name": "G6C4",
+    "way": 6,
+    "life": 990,
+    "line": 563,
+    "said": 874,
+    "low": 580,
+    "high": 1316,
+    "inside": true
+   }
+  ]
+ },
+ "50": {
+  "batteries": 59,
+  "ways": 15,
+  "methods": {
+   "middle life": {
+    "mape": 62.95,
+    "median": 42.49,
+    "mae": 338.33,
+    "rmse": 421.1,
+    "n": 59,
+    "mape_90": [
+     37.8,
+     91.7
+    ]
+   },
+   "straight line": {
+    "mape": 63.83,
+    "median": 53.32,
+    "mae": 364.95,
+    "rmse": 438.12,
+    "n": 59,
+    "mape_90": [
+     46.3,
+     85.5
+    ]
+   },
+   "way of use only": {
+    "mape": 30.07,
+    "median": 18.49,
+    "mae": 164.33,
+    "rmse": 209.23,
+    "n": 59,
+    "mape_90": [
+     19.1,
+     46.6
+    ]
+   },
+   "simulated only": {
+    "mape": 53.88,
+    "median": 35.98,
+    "mae": 286.54,
+    "rmse": 343.5,
+    "n": 59,
+    "mape_90": [
+     30.8,
+     85.3
+    ]
+   },
+   "final model": {
+    "mape": 27.05,
+    "median": 18.81,
+    "mae": 145.89,
+    "rmse": 188.9,
+    "n": 59,
+    "mape_90": [
+     18.8,
+     36.2
+    ]
+   },
+   "real only, trees": {
+    "mape": 30.61,
+    "median": 18.09,
+    "mae": 162.58,
+    "rmse": 206.8,
+    "n": 59,
+    "mape_90": [
+     20.2,
+     43.4
+    ]
+   },
+   "real + simulator's guess": {
+    "mape": 26.72,
+    "median": 19.4,
+    "mae": 144.44,
+    "rmse": 187.78,
+    "n": 59,
+    "mape_90": [
+     18.5,
+     35.7
+    ]
+   },
+   "simulator corrected by real": {
+    "mape": 29.47,
+    "median": 20.25,
+    "mae": 175.1,
+    "rmse": 224.0,
+    "n": 59,
+    "mape_90": [
+     22.7,
+     36.6
+    ]
+   },
+   "one mixed set": {
+    "mape": 26.79,
+    "median": 20.29,
+    "mae": 164.29,
+    "rmse": 220.46,
+    "n": 59,
+    "mape_90": [
+     20.6,
+     33.0
+    ]
+   }
+  },
+  "gain_over_line_90": [
+   20.5,
+   54.6
+  ],
+  "range": {
+   "promised": 0.8,
+   "held": 0.746,
+   "factor": 1.403
+  },
+  "each": [
+   {
+    "name": "G13C1",
+    "way": 13,
+    "life": 251,
+    "line": 57,
+    "said": 160,
+    "low": 114,
+    "high": 225,
+    "inside": false
+   },
+   {
+    "name": "G13C2",
+    "way": 13,
+    "life": 523,
+    "line": 77,
+    "said": 262,
+    "low": 187,
+    "high": 368,
+    "inside": false
+   },
+   {
+    "name": "G13C3",
+    "way": 13,
+    "life": 411,
+    "line": 82,
+    "said": 285,
+    "low": 203,
+    "high": 400,
+    "inside": false
+   },
+   {
+    "name": "G13C4",
+    "way": 13,
+    "life": 343,
+    "line": 79,
+    "said": 287,
+    "low": 204,
+    "high": 402,
+    "inside": true
+   },
+   {
+    "name": "G18C1",
+    "way": 18,
+    "life": 1022,
+    "line": 569,
+    "said": 365,
+    "low": 260,
+    "high": 512,
+    "inside": false
+   },
+   {
+    "name": "G18C2",
+    "way": 18,
+    "life": 629,
+    "line": 569,
+    "said": 363,
+    "low": 259,
+    "high": 509,
+    "inside": false
+   },
+   {
+    "name": "G18C3",
+    "way": 18,
+    "life": 595,
+    "line": 569,
+    "said": 363,
+    "low": 259,
+    "high": 509,
+    "inside": false
+   },
+   {
+    "name": "G18C4",
+    "way": 18,
+    "life": 512,
+    "line": 569,
+    "said": 363,
+    "low": 259,
+    "high": 509,
+    "inside": false
+   },
+   {
+    "name": "G19C1",
+    "way": 19,
+    "life": 257,
+    "line": 569,
+    "said": 309,
+    "low": 221,
+    "high": 434,
+    "inside": true
+   },
+   {
+    "name": "G19C2",
+    "way": 19,
+    "life": 164,
+    "line": 569,
+    "said": 310,
+    "low": 221,
+    "high": 435,
+    "inside": false
+   },
+   {
+    "name": "G19C3",
+    "way": 19,
+    "life": 388,
+    "line": 569,
+    "said": 287,
+    "low": 205,
+    "high": 402,
+    "inside": true
+   },
+   {
+    "name": "G19C4",
+    "way": 19,
+    "life": 117,
+    "line": 569,
+    "said": 276,
+    "low": 197,
+    "high": 387,
+    "inside": false
+   },
+   {
+    "name": "G20C1",
+    "way": 20,
+    "life": 282,
+    "line": 544,
+    "said": 420,
+    "low": 299,
+    "high": 589,
+    "inside": false
+   },
+   {
+    "name": "G20C2",
+    "way": 20,
+    "life": 325,
+    "line": 800,
+    "said": 428,
+    "low": 305,
+    "high": 600,
+    "inside": true
+   },
+   {
+    "name": "G20C3",
+    "way": 20,
+    "life": 362,
+    "line": 384,
+    "said": 429,
+    "low": 306,
+    "high": 601,
+    "inside": true
+   },
+   {
+    "name": "G20C4",
+    "way": 20,
+    "life": 489,
+    "line": 690,
+    "said": 428,
+    "low": 305,
+    "high": 600,
+    "inside": true
+   },
+   {
+    "name": "G37C1",
+    "way": 37,
+    "life": 540,
+    "line": 664,
+    "said": 421,
+    "low": 300,
+    "high": 590,
+    "inside": true
+   },
+   {
+    "name": "G37C2",
+    "way": 37,
+    "life": 553,
+    "line": 1414,
+    "said": 433,
+    "low": 309,
+    "high": 607,
+    "inside": true
+   },
+   {
+    "name": "G37C3",
+    "way": 37,
+    "life": 506,
+    "line": 821,
+    "said": 397,
+    "low": 283,
+    "high": 557,
+    "inside": true
+   },
+   {
+    "name": "G37C4",
+    "way": 37,
+    "life": 423,
+    "line": 1414,
+    "said": 447,
+    "low": 319,
+    "high": 627,
+    "inside": true
+   },
+   {
+    "name": "G43C1",
+    "way": 43,
+    "life": 1153,
+    "line": 451,
+    "said": 930,
+    "low": 663,
+    "high": 1305,
+    "inside": true
+   },
+   {
+    "name": "G43C2",
+    "way": 43,
+    "life": 1060,
+    "line": 495,
+    "said": 969,
+    "low": 691,
+    "high": 1359,
+    "inside": true
+   },
+   {
+    "name": "G43C3",
+    "way": 43,
+    "life": 1184,
+    "line": 523,
+    "said": 1030,
+    "low": 734,
+    "high": 1444,
+    "inside": true
+   },
+   {
+    "name": "G43C4",
+    "way": 43,
+    "life": 1059,
+    "line": 413,
+    "said": 884,
+    "low": 630,
+    "high": 1239,
+    "inside": true
+   },
+   {
+    "name": "G45C1",
+    "way": 45,
+    "life": 509,
+    "line": 297,
+    "said": 560,
+    "low": 399,
+    "high": 785,
+    "inside": true
+   },
+   {
+    "name": "G45C2",
+    "way": 45,
+    "life": 442,
+    "line": 284,
+    "said": 578,
+    "low": 412,
+    "high": 810,
+    "inside": true
+   },
+   {
+    "name": "G45C3",
+    "way": 45,
+    "life": 464,
+    "line": 563,
+    "said": 574,
+    "low": 409,
+    "high": 804,
+    "inside": true
+   },
+   {
+    "name": "G45C4",
+    "way": 45,
+    "life": 556,
+    "line": 330,
+    "said": 600,
+    "low": 427,
+    "high": 841,
+    "inside": true
+   },
+   {
+    "name": "G4C1",
+    "way": 4,
+    "life": 851,
+    "line": 649,
+    "said": 800,
+    "low": 570,
+    "high": 1122,
+    "inside": true
+   },
+   {
+    "name": "G4C2",
+    "way": 4,
+    "life": 872,
+    "line": 502,
+    "said": 750,
+    "low": 535,
+    "high": 1052,
+    "inside": true
+   },
+   {
+    "name": "G4C3",
+    "way": 4,
+    "life": 963,
+    "line": 658,
+    "said": 802,
+    "low": 572,
+    "high": 1125,
+    "inside": true
+   },
+   {
+    "name": "G4C4",
+    "way": 4,
+    "life": 747,
+    "line": 543,
+    "said": 745,
+    "low": 531,
+    "high": 1045,
+    "inside": true
+   },
+   {
+    "name": "G50C1",
+    "way": 50,
+    "life": 983,
+    "line": 940,
+    "said": 901,
+    "low": 642,
+    "high": 1264,
+    "inside": true
+   },
+   {
+    "name": "G50C2",
+    "way": 50,
+    "life": 712,
+    "line": 513,
+    "said": 947,
+    "low": 675,
+    "high": 1328,
+    "inside": true
+   },
+   {
+    "name": "G50C3",
+    "way": 50,
+    "life": 1209,
+    "line": 546,
+    "said": 893,
+    "low": 637,
+    "high": 1253,
+    "inside": true
+   },
+   {
+    "name": "G50C4",
+    "way": 50,
+    "life": 970,
+    "line": 379,
+    "said": 971,
+    "low": 692,
+    "high": 1362,
+    "inside": true
+   },
+   {
+    "name": "G53C1",
+    "way": 53,
+    "life": 131,
+    "line": 50,
+    "said": 263,
+    "low": 187,
+    "high": 369,
+    "inside": false
+   },
+   {
+    "name": "G53C2",
+    "way": 53,
+    "life": 147,
+    "line": 50,
+    "said": 275,
+    "low": 196,
+    "high": 386,
+    "inside": false
+   },
+   {
+    "name": "G53C3",
+    "way": 53,
+    "life": 144,
+    "line": 50,
+    "said": 306,
+    "low": 218,
+    "high": 429,
+    "inside": false
+   },
+   {
+    "name": "G53C4",
+    "way": 53,
+    "life": 476,
+    "line": 77,
+    "said": 416,
+    "low": 296,
+    "high": 583,
+    "inside": true
+   },
+   {
+    "name": "G56C1",
+    "way": 56,
+    "life": 824,
+    "line": 135,
+    "said": 669,
+    "low": 477,
+    "high": 938,
+    "inside": true
+   },
+   {
+    "name": "G56C2",
+    "way": 56,
+    "life": 785,
+    "line": 165,
+    "said": 646,
+    "low": 460,
+    "high": 905,
+    "inside": true
+   },
+   {
+    "name": "G56C3",
+    "way": 56,
+    "life": 681,
+    "line": 255,
+    "said": 636,
+    "low": 453,
+    "high": 892,
+    "inside": true
+   },
+   {
+    "name": "G56C4",
+    "way": 56,
+    "life": 637,
+    "line": 89,
+    "said": 638,
+    "low": 455,
+    "high": 895,
+    "inside": true
+   },
+   {
+    "name": "G57C1",
+    "way": 57,
+    "life": 1461,
+    "line": 513,
+    "said": 1063,
+    "low": 758,
+    "high": 1491,
+    "inside": true
+   },
+   {
+    "name": "G57C2",
+    "way": 57,
+    "life": 1550,
+    "line": 1371,
+    "said": 1116,
+    "low": 795,
+    "high": 1565,
+    "inside": true
+   },
+   {
+    "name": "G57C3",
+    "way": 57,
+    "life": 1228,
+    "line": 1414,
+    "said": 1129,
+    "low": 805,
+    "high": 1584,
+    "inside": true
+   },
+   {
+    "name": "G57C4",
+    "way": 57,
+    "life": 1291,
+    "line": 1414,
+    "said": 1210,
+    "low": 863,
+    "high": 1698,
+    "inside": true
+   },
+   {
+    "name": "G59C1",
+    "way": 59,
+    "life": 1375,
+    "line": 852,
+    "said": 1156,
+    "low": 824,
+    "high": 1622,
+    "inside": true
+   },
+   {
+    "name": "G59C2",
+    "way": 59,
+    "life": 1347,
+    "line": 713,
+    "said": 1123,
+    "low": 801,
+    "high": 1576,
+    "inside": true
+   },
+   {
+    "name": "G59C3",
+    "way": 59,
+    "life": 1181,
+    "line": 610,
+    "said": 1145,
+    "low": 816,
+    "high": 1605,
+    "inside": true
+   },
+   {
+    "name": "G59C4",
+    "way": 59,
+    "life": 1170,
+    "line": 1054,
+    "said": 1171,
+    "low": 835,
+    "high": 1642,
+    "inside": true
+   },
+   {
+    "name": "G61C2",
+    "way": 61,
+    "life": 774,
+    "line": 251,
+    "said": 690,
+    "low": 492,
+    "high": 968,
+    "inside": true
+   },
+   {
+    "name": "G61C3",
+    "way": 61,
+    "life": 485,
+    "line": 286,
+    "said": 699,
+    "low": 498,
+    "high": 980,
+    "inside": false
+   },
+   {
+    "name": "G61C4",
+    "way": 61,
+    "life": 774,
+    "line": 172,
+    "said": 711,
+    "low": 507,
+    "high": 997,
+    "inside": true
+   },
+   {
+    "name": "G6C1",
+    "way": 6,
+    "life": 1024,
+    "line": 816,
+    "said": 923,
+    "low": 658,
+    "high": 1294,
+    "inside": true
+   },
+   {
+    "name": "G6C2",
+    "way": 6,
+    "life": 1288,
+    "line": 1050,
+    "said": 953,
+    "low": 680,
+    "high": 1337,
+    "inside": true
+   },
+   {
+    "name": "G6C3",
+    "way": 6,
+    "life": 1361,
+    "line": 789,
+    "said": 932,
+    "low": 664,
+    "high": 1307,
+    "inside": false
+   },
+   {
+    "name": "G6C4",
+    "way": 6,
+    "life": 990,
+    "line": 309,
+    "said": 913,
+    "low": 651,
+    "high": 1280,
+    "inside": true
+   }
+  ]
+ },
+ "100": {
+  "batteries": 59,
+  "ways": 15,
+  "methods": {
+   "middle life": {
+    "mape": 63.38,
+    "median": 42.01,
+    "mae": 337.76,
+    "rmse": 419.19,
+    "n": 59,
+    "mape_90": [
+     37.9,
+     92.7
+    ]
+   },
+   "straight line": {
+    "mape": 46.14,
+    "median": 38.99,
+    "mae": 331.98,
+    "rmse": 398.39,
+    "n": 59,
+    "mape_90": [
+     40.4,
+     52.0
+    ]
+   },
+   "way of use only": {
+    "mape": 38.66,
+    "median": 18.97,
+    "mae": 178.2,
+    "rmse": 226.7,
+    "n": 59,
+    "mape_90": [
+     20.5,
+     58.8
+    ]
+   },
+   "simulated only": {
+    "mape": 34.4,
+    "median": 33.24,
+    "mae": 244.77,
+    "rmse": 298.12,
+    "n": 59,
+    "mape_90": [
+     28.6,
+     41.0
+    ]
+   },
+   "final model": {
+    "mape": 31.85,
+    "median": 17.05,
+    "mae": 157.31,
+    "rmse": 198.29,
+    "n": 59,
+    "mape_90": [
+     19.5,
+     47.6
+    ]
+   },
+   "real only, trees": {
+    "mape": 30.92,
+    "median": 17.07,
+    "mae": 159.71,
+    "rmse": 211.0,
+    "n": 59,
+    "mape_90": [
+     19.1,
+     44.5
+    ]
+   },
+   "real + simulator's guess": {
+    "mape": 30.96,
+    "median": 17.52,
+    "mae": 159.29,
+    "rmse": 200.17,
+    "n": 59,
+    "mape_90": [
+     19.4,
+     44.7
+    ]
+   },
+   "simulator corrected by real": {
+    "mape": 26.99,
+    "median": 19.1,
+    "mae": 155.32,
+    "rmse": 203.25,
+    "n": 59,
+    "mape_90": [
+     19.7,
+     35.0
+    ]
+   },
+   "one mixed set": {
+    "mape": 27.94,
+    "median": 18.41,
+    "mae": 162.32,
+    "rmse": 213.01,
+    "n": 59,
+    "mape_90": [
+     19.9,
+     38.0
+    ]
+   }
+  },
+  "gain_over_line_90": [
+   -3.6,
+   29.0
+  ],
+  "range": {
+   "promised": 0.8,
+   "held": 0.695,
+   "factor": 1.373
+  },
+  "each": [
+   {
+    "name": "G13C1",
+    "way": 13,
+    "life": 251,
+    "line": 102,
+    "said": 409,
+    "low": 297,
+    "high": 561,
+    "inside": false
+   },
+   {
+    "name": "G13C2",
+    "way": 13,
+    "life": 523,
+    "line": 134,
+    "said": 463,
+    "low": 337,
+    "high": 635,
+    "inside": true
+   },
+   {
+    "name": "G13C3",
+    "way": 13,
+    "life": 411,
+    "line": 134,
+    "said": 428,
+    "low": 311,
+    "high": 587,
+    "inside": true
+   },
+   {
+    "name": "G13C4",
+    "way": 13,
+    "life": 343,
+    "line": 128,
+    "said": 415,
+    "low": 302,
+    "high": 570,
+    "inside": true
+   },
+   {
+    "name": "G18C1",
+    "way": 18,
+    "life": 1022,
+    "line": 282,
+    "said": 790,
+    "low": 575,
+    "high": 1084,
+    "inside": true
+   },
+   {
+    "name": "G18C2",
+    "way": 18,
+    "life": 629,
+    "line": 389,
+    "said": 867,
+    "low": 631,
+    "high": 1190,
+    "inside": false
+   },
+   {
+    "name": "G18C3",
+    "way": 18,
+    "life": 595,
+    "line": 421,
+    "said": 883,
+    "low": 643,
+    "high": 1213,
+    "inside": false
+   },
+   {
+    "name": "G18C4",
+    "way": 18,
+    "life": 512,
+    "line": 339,
+    "said": 803,
+    "low": 585,
+    "high": 1103,
+    "inside": false
+   },
+   {
+    "name": "G19C1",
+    "way": 19,
+    "life": 257,
+    "line": 100,
+    "said": 310,
+    "low": 226,
+    "high": 425,
+    "inside": true
+   },
+   {
+    "name": "G19C2",
+    "way": 19,
+    "life": 164,
+    "line": 100,
+    "said": 297,
+    "low": 216,
+    "high": 408,
+    "inside": false
+   },
+   {
+    "name": "G19C3",
+    "way": 19,
+    "life": 388,
+    "line": 100,
+    "said": 313,
+    "low": 228,
+    "high": 430,
+    "inside": true
+   },
+   {
+    "name": "G19C4",
+    "way": 19,
+    "life": 117,
+    "line": 100,
+    "said": 305,
+    "low": 222,
+    "high": 419,
+    "inside": false
+   },
+   {
+    "name": "G20C1",
+    "way": 20,
+    "life": 282,
+    "line": 513,
+    "said": 392,
+    "low": 285,
+    "high": 538,
+    "inside": false
+   },
+   {
+    "name": "G20C2",
+    "way": 20,
+    "life": 325,
+    "line": 659,
+    "said": 430,
+    "low": 313,
+    "high": 591,
+    "inside": true
+   },
+   {
+    "name": "G20C3",
+    "way": 20,
+    "life": 362,
+    "line": 337,
+    "said": 365,
+    "low": 266,
+    "high": 501,
+    "inside": true
+   },
+   {
+    "name": "G20C4",
+    "way": 20,
+    "life": 489,
+    "line": 581,
+    "said": 458,
+    "low": 333,
+    "high": 628,
+    "inside": true
+   },
+   {
+    "name": "G37C1",
+    "way": 37,
+    "life": 540,
+    "line": 565,
+    "said": 231,
+    "low": 168,
+    "high": 318,
+    "inside": false
+   },
+   {
+    "name": "G37C2",
+    "way": 37,
+    "life": 553,
+    "line": 997,
+    "said": 468,
+    "low": 341,
+    "high": 643,
+    "inside": true
+   },
+   {
+    "name": "G37C3",
+    "way": 37,
+    "life": 506,
+    "line": 693,
+    "said": 432,
+    "low": 315,
+    "high": 594,
+    "inside": true
+   },
+   {
+    "name": "G37C4",
+    "way": 37,
+    "life": 423,
+    "line": 1082,
+    "said": 464,
+    "low": 338,
+    "high": 637,
+    "inside": true
+   },
+   {
+    "name": "G43C1",
+    "way": 43,
+    "life": 1153,
+    "line": 474,
+    "said": 924,
+    "low": 673,
+    "high": 1269,
+    "inside": true
+   },
+   {
+    "name": "G43C2",
+    "way": 43,
+    "life": 1060,
+    "line": 525,
+    "said": 990,
+    "low": 721,
+    "high": 1360,
+    "inside": true
+   },
+   {
+    "name": "G43C3",
+    "way": 43,
+    "life": 1184,
+    "line": 507,
+    "said": 982,
+    "low": 715,
+    "high": 1349,
+    "inside": true
+   },
+   {
+    "name": "G43C4",
+    "way": 43,
+    "life": 1059,
+    "line": 438,
+    "said": 894,
+    "low": 651,
+    "high": 1228,
+    "inside": true
+   },
+   {
+    "name": "G45C1",
+    "way": 45,
+    "life": 509,
+    "line": 393,
+    "said": 543,
+    "low": 395,
+    "high": 745,
+    "inside": true
+   },
+   {
+    "name": "G45C2",
+    "way": 45,
+    "life": 442,
+    "line": 362,
+    "said": 537,
+    "low": 391,
+    "high": 737,
+    "inside": true
+   },
+   {
+    "name": "G45C3",
+    "way": 45,
+    "life": 464,
+    "line": 624,
+    "said": 576,
+    "low": 420,
+    "high": 792,
+    "inside": true
+   },
+   {
+    "name": "G45C4",
+    "way": 45,
+    "life": 556,
+    "line": 440,
+    "said": 561,
+    "low": 409,
+    "high": 771,
+    "inside": true
+   },
+   {
+    "name": "G4C1",
+    "way": 4,
+    "life": 851,
+    "line": 608,
+    "said": 715,
+    "low": 520,
+    "high": 981,
+    "inside": true
+   },
+   {
+    "name": "G4C2",
+    "way": 4,
+    "life": 872,
+    "line": 560,
+    "said": 720,
+    "low": 524,
+    "high": 988,
+    "inside": true
+   },
+   {
+    "name": "G4C3",
+    "way": 4,
+    "life": 963,
+    "line": 626,
+    "said": 732,
+    "low": 533,
+    "high": 1005,
+    "inside": true
+   },
+   {
+    "name": "G4C4",
+    "way": 4,
+    "life": 747,
+    "line": 557,
+    "said": 682,
+    "low": 497,
+    "high": 937,
+    "inside": true
+   },
+   {
+    "name": "G50C1",
+    "way": 50,
+    "life": 983,
+    "line": 816,
+    "said": 1005,
+    "low": 732,
+    "high": 1380,
+    "inside": true
+   },
+   {
+    "name": "G50C2",
+    "way": 50,
+    "life": 712,
+    "line": 503,
+    "said": 1006,
+    "low": 733,
+    "high": 1382,
+    "inside": false
+   },
+   {
+    "name": "G50C3",
+    "way": 50,
+    "life": 1209,
+    "line": 645,
+    "said": 1023,
+    "low": 745,
+    "high": 1406,
+    "inside": true
+   },
+   {
+    "name": "G50C4",
+    "way": 50,
+    "life": 970,
+    "line": 351,
+    "said": 865,
+    "low": 630,
+    "high": 1188,
+    "inside": true
+   },
+   {
+    "name": "G53C1",
+    "way": 53,
+    "life": 131,
+    "line": 100,
+    "said": 371,
+    "low": 270,
+    "high": 509,
+    "inside": false
+   },
+   {
+    "name": "G53C2",
+    "way": 53,
+    "life": 147,
+    "line": 100,
+    "said": 392,
+    "low": 286,
+    "high": 539,
+    "inside": false
+   },
+   {
+    "name": "G53C3",
+    "way": 53,
+    "life": 144,
+    "line": 100,
+    "said": 465,
+    "low": 339,
+    "high": 639,
+    "inside": false
+   },
+   {
+    "name": "G53C4",
+    "way": 53,
+    "life": 476,
+    "line": 145,
+    "said": 474,
+    "low": 345,
+    "high": 651,
+    "inside": true
+   },
+   {
+    "name": "G56C1",
+    "way": 56,
+    "life": 824,
+    "line": 217,
+    "said": 718,
+    "low": 523,
+    "high": 986,
+    "inside": true
+   },
+   {
+    "name": "G56C2",
+    "way": 56,
+    "life": 785,
+    "line": 259,
+    "said": 720,
+    "low": 525,
+    "high": 989,
+    "inside": true
+   },
+   {
+    "name": "G56C3",
+    "way": 56,
+    "life": 681,
+    "line": 329,
+    "said": 702,
+    "low": 511,
+    "high": 964,
+    "inside": true
+   },
+   {
+    "name": "G56C4",
+    "way": 56,
+    "life": 637,
+    "line": 145,
+    "said": 625,
+    "low": 455,
+    "high": 858,
+    "inside": true
+   },
+   {
+    "name": "G57C1",
+    "way": 57,
+    "life": 1461,
+    "line": 572,
+    "said": 1019,
+    "low": 742,
+    "high": 1400,
+    "inside": false
+   },
+   {
+    "name": "G57C2",
+    "way": 57,
+    "life": 1550,
+    "line": 957,
+    "said": 1038,
+    "low": 756,
+    "high": 1425,
+    "inside": false
+   },
+   {
+    "name": "G57C3",
+    "way": 57,
+    "life": 1228,
+    "line": 1012,
+    "said": 1053,
+    "low": 767,
+    "high": 1446,
+    "inside": true
+   },
+   {
+    "name": "G57C4",
+    "way": 57,
+    "life": 1291,
+    "line": 1414,
+    "said": 1160,
+    "low": 844,
+    "high": 1592,
+    "inside": true
+   },
+   {
+    "name": "G59C1",
+    "way": 59,
+    "life": 1375,
+    "line": 860,
+    "said": 977,
+    "low": 711,
+    "high": 1341,
+    "inside": false
+   },
+   {
+    "name": "G59C2",
+    "way": 59,
+    "life": 1347,
+    "line": 763,
+    "said": 966,
+    "low": 703,
+    "high": 1326,
+    "inside": false
+   },
+   {
+    "name": "G59C3",
+    "way": 59,
+    "life": 1181,
+    "line": 666,
+    "said": 1002,
+    "low": 730,
+    "high": 1376,
+    "inside": true
+   },
+   {
+    "name": "G59C4",
+    "way": 59,
+    "life": 1170,
+    "line": 911,
+    "said": 979,
+    "low": 713,
+    "high": 1344,
+    "inside": true
+   },
+   {
+    "name": "G61C2",
+    "way": 61,
+    "life": 774,
+    "line": 340,
+    "said": 723,
+    "low": 527,
+    "high": 994,
+    "inside": true
+   },
+   {
+    "name": "G61C3",
+    "way": 61,
+    "life": 485,
+    "line": 392,
+    "said": 727,
+    "low": 530,
+    "high": 999,
+    "inside": false
+   },
+   {
+    "name": "G61C4",
+    "way": 61,
+    "life": 774,
+    "line": 232,
+    "said": 659,
+    "low": 480,
+    "high": 904,
+    "inside": true
+   },
+   {
+    "name": "G6C1",
+    "way": 6,
+    "life": 1024,
+    "line": 756,
+    "said": 1013,
+    "low": 737,
+    "high": 1391,
+    "inside": true
+   },
+   {
+    "name": "G6C2",
+    "way": 6,
+    "life": 1288,
+    "line": 820,
+    "said": 983,
+    "low": 716,
+    "high": 1349,
+    "inside": true
+   },
+   {
+    "name": "G6C3",
+    "way": 6,
+    "life": 1361,
+    "line": 735,
+    "said": 983,
+    "low": 716,
+    "high": 1350,
+    "inside": false
+   },
+   {
+    "name": "G6C4",
+    "way": 6,
+    "life": 990,
+    "line": 458,
+    "said": 898,
+    "low": 654,
+    "high": 1233,
+    "inside": true
+   }
+  ]
+ },
+ "150": {
+  "batteries": 55,
+  "ways": 15,
+  "methods": {
+   "middle life": {
+    "mape": 44.03,
+    "median": 40.81,
+    "mae": 330.36,
+    "rmse": 417.67,
+    "n": 55,
+    "mape_90": [
+     32.8,
+     56.6
+    ]
+   },
+   "straight line": {
+    "mape": 39.7,
+    "median": 37.62,
+    "mae": 310.78,
+    "rmse": 372.15,
+    "n": 55,
+    "mape_90": [
+     35.5,
+     43.8
+    ]
+   },
+   "way of use only": {
+    "mape": 25.71,
+    "median": 17.29,
+    "mae": 170.3,
+    "rmse": 221.51,
+    "n": 55,
+    "mape_90": [
+     18.9,
+     34.5
+    ]
+   },
+   "simulated only": {
+    "mape": 30.96,
+    "median": 25.49,
+    "mae": 258.03,
+    "rmse": 338.82,
+    "n": 55,
+    "mape_90": [
+     26.1,
+     36.2
+    ]
+   },
+   "final model": {
+    "mape": 21.39,
+    "median": 18.72,
+    "mae": 159.65,
+    "rmse": 200.71,
+    "n": 55,
+    "mape_90": [
+     18.8,
+     24.5
+    ]
+   },
+   "real only, trees": {
+    "mape": 20.14,
+    "median": 17.33,
+    "mae": 146.19,
+    "rmse": 188.99,
+    "n": 55,
+    "mape_90": [
+     16.9,
+     24.1
+    ]
+   },
+   "real + simulator's guess": {
+    "mape": 21.4,
+    "median": 18.08,
+    "mae": 159.42,
+    "rmse": 200.51,
+    "n": 55,
+    "mape_90": [
+     18.7,
+     24.8
+    ]
+   },
+   "simulator corrected by real": {
+    "mape": 20.03,
+    "median": 15.08,
+    "mae": 146.41,
+    "rmse": 195.41,
+    "n": 55,
+    "mape_90": [
+     16.0,
+     24.7
+    ]
+   },
+   "one mixed set": {
+    "mape": 18.99,
+    "median": 17.55,
+    "mae": 149.2,
+    "rmse": 195.33,
+    "n": 55,
+    "mape_90": [
+     16.0,
+     22.1
+    ]
+   }
+  },
+  "gain_over_line_90": [
+   13.5,
+   23.0
+  ],
+  "range": {
+   "promised": 0.8,
+   "held": 0.8,
+   "factor": 1.369
+  },
+  "each": [
+   {
+    "name": "G13C1",
+    "way": 13,
+    "life": 251,
+    "line": 156,
+    "said": 374,
+    "low": 273,
+    "high": 512,
+    "inside": false
+   },
+   {
+    "name": "G13C2",
+    "way": 13,
+    "life": 523,
+    "line": 203,
+    "said": 438,
+    "low": 320,
+    "high": 600,
+    "inside": true
+   },
+   {
+    "name": "G13C3",
+    "way": 13,
+    "life": 411,
+    "line": 201,
+    "said": 463,
+    "low": 339,
+    "high": 634,
+    "inside": true
+   },
+   {
+    "name": "G13C4",
+    "way": 13,
+    "life": 343,
+    "line": 188,
+    "said": 430,
+    "low": 314,
+    "high": 588,
+    "inside": true
+   },
+   {
+    "name": "G18C1",
+    "way": 18,
+    "life": 1022,
+    "line": 360,
+    "said": 767,
+    "low": 560,
+    "high": 1050,
+    "inside": true
+   },
+   {
+    "name": "G18C2",
+    "way": 18,
+    "life": 629,
+    "line": 398,
+    "said": 671,
+    "low": 490,
+    "high": 918,
+    "inside": true
+   },
+   {
+    "name": "G18C3",
+    "way": 18,
+    "life": 595,
+    "line": 458,
+    "said": 766,
+    "low": 560,
+    "high": 1049,
+    "inside": true
+   },
+   {
+    "name": "G18C4",
+    "way": 18,
+    "life": 512,
+    "line": 376,
+    "said": 628,
+    "low": 459,
+    "high": 860,
+    "inside": true
+   },
+   {
+    "name": "G19C1",
+    "way": 19,
+    "life": 257,
+    "line": 150,
+    "said": 356,
+    "low": 260,
+    "high": 488,
+    "inside": false
+   },
+   {
+    "name": "G19C2",
+    "way": 19,
+    "life": 164,
+    "line": 150,
+    "said": 322,
+    "low": 235,
+    "high": 440,
+    "inside": false
+   },
+   {
+    "name": "G19C3",
+    "way": 19,
+    "life": 388,
+    "line": 150,
+    "said": 374,
+    "low": 273,
+    "high": 512,
+    "inside": true
+   },
+   {
+    "name": "G20C1",
+    "way": 20,
+    "life": 282,
+    "line": 488,
+    "said": 396,
+    "low": 289,
+    "high": 542,
+    "inside": false
+   },
+   {
+    "name": "G20C2",
+    "way": 20,
+    "life": 325,
+    "line": 594,
+    "said": 434,
+    "low": 317,
+    "high": 594,
+    "inside": true
+   },
+   {
+    "name": "G20C3",
+    "way": 20,
+    "life": 362,
+    "line": 297,
+    "said": 389,
+    "low": 285,
+    "high": 533,
+    "inside": true
+   },
+   {
+    "name": "G20C4",
+    "way": 20,
+    "life": 489,
+    "line": 543,
+    "said": 443,
+    "low": 324,
+    "high": 607,
+    "inside": true
+   },
+   {
+    "name": "G37C1",
+    "way": 37,
+    "life": 540,
+    "line": 620,
+    "said": 388,
+    "low": 283,
+    "high": 531,
+    "inside": false
+   },
+   {
+    "name": "G37C2",
+    "way": 37,
+    "life": 553,
+    "line": 792,
+    "said": 491,
+    "low": 359,
+    "high": 672,
+    "inside": true
+   },
+   {
+    "name": "G37C3",
+    "way": 37,
+    "life": 506,
+    "line": 678,
+    "said": 470,
+    "low": 343,
+    "high": 643,
+    "inside": true
+   },
+   {
+    "name": "G37C4",
+    "way": 37,
+    "life": 423,
+    "line": 878,
+    "said": 493,
+    "low": 360,
+    "high": 675,
+    "inside": true
+   },
+   {
+    "name": "G43C1",
+    "way": 43,
+    "life": 1153,
+    "line": 474,
+    "said": 857,
+    "low": 626,
+    "high": 1173,
+    "inside": true
+   },
+   {
+    "name": "G43C2",
+    "way": 43,
+    "life": 1060,
+    "line": 525,
+    "said": 898,
+    "low": 656,
+    "high": 1229,
+    "inside": true
+   },
+   {
+    "name": "G43C3",
+    "way": 43,
+    "life": 1184,
+    "line": 507,
+    "said": 909,
+    "low": 664,
+    "high": 1244,
+    "inside": true
+   },
+   {
+    "name": "G43C4",
+    "way": 43,
+    "life": 1059,
+    "line": 438,
+    "said": 816,
+    "low": 596,
+    "high": 1117,
+    "inside": true
+   },
+   {
+    "name": "G45C1",
+    "way": 45,
+    "life": 509,
+    "line": 393,
+    "said": 558,
+    "low": 408,
+    "high": 764,
+    "inside": true
+   },
+   {
+    "name": "G45C2",
+    "way": 45,
+    "life": 442,
+    "line": 362,
+    "said": 541,
+    "low": 395,
+    "high": 740,
+    "inside": true
+   },
+   {
+    "name": "G45C3",
+    "way": 45,
+    "life": 464,
+    "line": 624,
+    "said": 599,
+    "low": 438,
+    "high": 820,
+    "inside": true
+   },
+   {
+    "name": "G45C4",
+    "way": 45,
+    "life": 556,
+    "line": 440,
+    "said": 563,
+    "low": 412,
+    "high": 771,
+    "inside": true
+   },
+   {
+    "name": "G4C1",
+    "way": 4,
+    "life": 851,
+    "line": 650,
+    "said": 692,
+    "low": 506,
+    "high": 947,
+    "inside": true
+   },
+   {
+    "name": "G4C2",
+    "way": 4,
+    "life": 872,
+    "line": 614,
+    "said": 698,
+    "low": 510,
+    "high": 955,
+    "inside": true
+   },
+   {
+    "name": "G4C3",
+    "way": 4,
+    "life": 963,
+    "line": 665,
+    "said": 746,
+    "low": 545,
+    "high": 1022,
+    "inside": true
+   },
+   {
+    "name": "G4C4",
+    "way": 4,
+    "life": 747,
+    "line": 616,
+    "said": 679,
+    "low": 496,
+    "high": 929,
+    "inside": true
+   },
+   {
+    "name": "G50C1",
+    "way": 50,
+    "life": 983,
+    "line": 871,
+    "said": 1034,
+    "low": 756,
+    "high": 1416,
+    "inside": true
+   },
+   {
+    "name": "G50C2",
+    "way": 50,
+    "life": 712,
+    "line": 593,
+    "said": 964,
+    "low": 705,
+    "high": 1320,
+    "inside": true
+   },
+   {
+    "name": "G50C3",
+    "way": 50,
+    "life": 1209,
+    "line": 722,
+    "said": 1013,
+    "low": 740,
+    "high": 1387,
+    "inside": true
+   },
+   {
+    "name": "G50C4",
+    "way": 50,
+    "life": 970,
+    "line": 392,
+    "said": 842,
+    "low": 615,
+    "high": 1152,
+    "inside": true
+   },
+   {
+    "name": "G53C4",
+    "way": 53,
+    "life": 476,
+    "line": 311,
+    "said": 444,
+    "low": 325,
+    "high": 608,
+    "inside": true
+   },
+   {
+    "name": "G56C1",
+    "way": 56,
+    "life": 824,
+    "line": 384,
+    "said": 661,
+    "low": 483,
+    "high": 905,
+    "inside": true
+   },
+   {
+    "name": "G56C2",
+    "way": 56,
+    "life": 785,
+    "line": 431,
+    "said": 654,
+    "low": 478,
+    "high": 895,
+    "inside": true
+   },
+   {
+    "name": "G56C3",
+    "way": 56,
+    "life": 681,
+    "line": 455,
+    "said": 651,
+    "low": 475,
+    "high": 890,
+    "inside": true
+   },
+   {
+    "name": "G56C4",
+    "way": 56,
+    "life": 637,
+    "line": 279,
+    "said": 555,
+    "low": 405,
+    "high": 759,
+    "inside": true
+   },
+   {
+    "name": "G57C1",
+    "way": 57,
+    "life": 1461,
+    "line": 632,
+    "said": 991,
+    "low": 724,
+    "high": 1357,
+    "inside": false
+   },
+   {
+    "name": "G57C2",
+    "way": 57,
+    "life": 1550,
+    "line": 873,
+    "said": 1009,
+    "low": 737,
+    "high": 1381,
+    "inside": false
+   },
+   {
+    "name": "G57C3",
+    "way": 57,
+    "life": 1228,
+    "line": 983,
+    "said": 1026,
+    "low": 749,
+    "high": 1404,
+    "inside": true
+   },
+   {
+    "name": "G57C4",
+    "way": 57,
+    "life": 1291,
+    "line": 1414,
+    "said": 1156,
+    "low": 844,
+    "high": 1582,
+    "inside": true
+   },
+   {
+    "name": "G59C1",
+    "way": 59,
+    "life": 1375,
+    "line": 859,
+    "said": 944,
+    "low": 690,
+    "high": 1292,
+    "inside": false
+   },
+   {
+    "name": "G59C2",
+    "way": 59,
+    "life": 1347,
+    "line": 763,
+    "said": 968,
+    "low": 707,
+    "high": 1325,
+    "inside": false
+   },
+   {
+    "name": "G59C3",
+    "way": 59,
+    "life": 1181,
+    "line": 666,
+    "said": 973,
+    "low": 711,
+    "high": 1332,
+    "inside": true
+   },
+   {
+    "name": "G59C4",
+    "way": 59,
+    "life": 1170,
+    "line": 866,
+    "said": 951,
+    "low": 695,
+    "high": 1301,
+    "inside": true
+   },
+   {
+    "name": "G61C2",
+    "way": 61,
+    "life": 774,
+    "line": 340,
+    "said": 713,
+    "low": 521,
+    "high": 975,
+    "inside": true
+   },
+   {
+    "name": "G61C3",
+    "way": 61,
+    "life": 485,
+    "line": 392,
+    "said": 747,
+    "low": 546,
+    "high": 1023,
+    "inside": false
+   },
+   {
+    "name": "G61C4",
+    "way": 61,
+    "life": 774,
+    "line": 232,
+    "said": 627,
+    "low": 458,
+    "high": 858,
+    "inside": true
+   },
+   {
+    "name": "G6C1",
+    "way": 6,
+    "life": 1024,
+    "line": 776,
+    "said": 952,
+    "low": 696,
+    "high": 1303,
+    "inside": true
+   },
+   {
+    "name": "G6C2",
+    "way": 6,
+    "life": 1288,
+    "line": 830,
+    "said": 953,
+    "low": 696,
+    "high": 1304,
+    "inside": true
+   },
+   {
+    "name": "G6C3",
+    "way": 6,
+    "life": 1361,
+    "line": 792,
+    "said": 909,
+    "low": 664,
+    "high": 1243,
+    "inside": false
+   },
+   {
+    "name": "G6C4",
+    "way": 6,
+    "life": 990,
+    "line": 586,
+    "said": 894,
+    "low": 653,
+    "high": 1224,
+    "inside": true
+   }
+  ]
+ },
+ "200": {
+  "batteries": 54,
+  "ways": 15,
+  "methods": {
+   "middle life": {
+    "mape": 40.23,
+    "median": 40.53,
+    "mae": 328.72,
+    "rmse": 417.42,
+    "n": 54,
+    "mape_90": [
+     32.4,
+     48.1
+    ]
+   },
+   "straight line": {
+    "mape": 32.77,
+    "median": 31.2,
+    "mae": 262.56,
+    "rmse": 322.27,
+    "n": 54,
+    "mape_90": [
+     28.3,
+     36.9
+    ]
+   },
+   "way of use only": {
+    "mape": 22.52,
+    "median": 16.57,
+    "mae": 167.42,
+    "rmse": 220.25,
+    "n": 54,
+    "mape_90": [
+     17.9,
+     27.8
+    ]
+   },
+   "simulated only": {
+    "mape": 31.31,
+    "median": 28.28,
+    "mae": 281.79,
+    "rmse": 362.29,
+    "n": 54,
+    "mape_90": [
+     25.8,
+     36.6
+    ]
+   },
+   "final model": {
+    "mape": 19.26,
+    "median": 15.94,
+    "mae": 143.55,
+    "rmse": 179.32,
+    "n": 54,
+    "mape_90": [
+     16.5,
+     22.2
+    ]
+   },
+   "real only, trees": {
+    "mape": 19.75,
+    "median": 17.28,
+    "mae": 150.31,
+    "rmse": 193.06,
+    "n": 54,
+    "mape_90": [
+     16.9,
+     22.8
+    ]
+   },
+   "real + simulator's guess": {
+    "mape": 19.28,
+    "median": 15.02,
+    "mae": 142.74,
+    "rmse": 178.02,
+    "n": 54,
+    "mape_90": [
+     16.3,
+     22.4
+    ]
+   },
+   "simulator corrected by real": {
+    "mape": 19.63,
+    "median": 16.31,
+    "mae": 152.81,
+    "rmse": 200.1,
+    "n": 54,
+    "mape_90": [
+     16.5,
+     23.2
+    ]
+   },
+   "one mixed set": {
+    "mape": 18.82,
+    "median": 17.13,
+    "mae": 145.49,
+    "rmse": 189.59,
+    "n": 54,
+    "mape_90": [
+     16.5,
+     21.2
+    ]
+   }
+  },
+  "gain_over_line_90": [
+   8.4,
+   18.6
+  ],
+  "range": {
+   "promised": 0.8,
+   "held": 0.704,
+   "factor": 1.292
+  },
+  "each": [
+   {
+    "name": "G13C1",
+    "way": 13,
+    "life": 251,
+    "line": 226,
+    "said": 415,
+    "low": 321,
+    "high": 537,
+    "inside": false
+   },
+   {
+    "name": "G13C2",
+    "way": 13,
+    "life": 523,
+    "line": 293,
+    "said": 491,
+    "low": 380,
+    "high": 634,
+    "inside": true
+   },
+   {
+    "name": "G13C3",
+    "way": 13,
+    "life": 411,
+    "line": 288,
+    "said": 510,
+    "low": 394,
+    "high": 659,
+    "inside": true
+   },
+   {
+    "name": "G13C4",
+    "way": 13,
+    "life": 343,
+    "line": 265,
+    "said": 482,
+    "low": 373,
+    "high": 622,
+    "inside": false
+   },
+   {
+    "name": "G18C1",
+    "way": 18,
+    "life": 1022,
+    "line": 412,
+    "said": 818,
+    "low": 633,
+    "high": 1057,
+    "inside": true
+   },
+   {
+    "name": "G18C2",
+    "way": 18,
+    "life": 629,
+    "line": 397,
+    "said": 702,
+    "low": 543,
+    "high": 907,
+    "inside": true
+   },
+   {
+    "name": "G18C3",
+    "way": 18,
+    "life": 595,
+    "line": 461,
+    "said": 800,
+    "low": 619,
+    "high": 1034,
+    "inside": false
+   },
+   {
+    "name": "G18C4",
+    "way": 18,
+    "life": 512,
+    "line": 392,
+    "said": 673,
+    "low": 521,
+    "high": 870,
+    "inside": false
+   },
+   {
+    "name": "G19C1",
+    "way": 19,
+    "life": 257,
+    "line": 200,
+    "said": 385,
+    "low": 298,
+    "high": 498,
+    "inside": false
+   },
+   {
+    "name": "G19C3",
+    "way": 19,
+    "life": 388,
+    "line": 230,
+    "said": 433,
+    "low": 335,
+    "high": 560,
+    "inside": true
+   },
+   {
+    "name": "G20C1",
+    "way": 20,
+    "life": 282,
+    "line": 488,
+    "said": 370,
+    "low": 287,
+    "high": 479,
+    "inside": false
+   },
+   {
+    "name": "G20C2",
+    "way": 20,
+    "life": 325,
+    "line": 594,
+    "said": 416,
+    "low": 322,
+    "high": 538,
+    "inside": true
+   },
+   {
+    "name": "G20C3",
+    "way": 20,
+    "life": 362,
+    "line": 297,
+    "said": 308,
+    "low": 239,
+    "high": 398,
+    "inside": true
+   },
+   {
+    "name": "G20C4",
+    "way": 20,
+    "life": 489,
+    "line": 543,
+    "said": 421,
+    "low": 326,
+    "high": 544,
+    "inside": true
+   },
+   {
+    "name": "G37C1",
+    "way": 37,
+    "life": 540,
+    "line": 606,
+    "said": 339,
+    "low": 262,
+    "high": 438,
+    "inside": false
+   },
+   {
+    "name": "G37C2",
+    "way": 37,
+    "life": 553,
+    "line": 692,
+    "said": 443,
+    "low": 343,
+    "high": 573,
+    "inside": true
+   },
+   {
+    "name": "G37C3",
+    "way": 37,
+    "life": 506,
+    "line": 665,
+    "said": 421,
+    "low": 326,
+    "high": 544,
+    "inside": true
+   },
+   {
+    "name": "G37C4",
+    "way": 37,
+    "life": 423,
+    "line": 757,
+    "said": 462,
+    "low": 357,
+    "high": 597,
+    "inside": true
+   },
+   {
+    "name": "G43C1",
+    "way": 43,
+    "life": 1153,
+    "line": 559,
+    "said": 851,
+    "low": 658,
+    "high": 1099,
+    "inside": false
+   },
+   {
+    "name": "G43C2",
+    "way": 43,
+    "life": 1060,
+    "line": 667,
+    "said": 997,
+    "low": 772,
+    "high": 1289,
+    "inside": true
+   },
+   {
+    "name": "G43C3",
+    "way": 43,
+    "life": 1184,
+    "line": 617,
+    "said": 1007,
+    "low": 779,
+    "high": 1301,
+    "inside": true
+   },
+   {
+    "name": "G43C4",
+    "way": 43,
+    "life": 1059,
+    "line": 534,
+    "said": 860,
+    "low": 665,
+    "high": 1111,
+    "inside": true
+   },
+   {
+    "name": "G45C1",
+    "way": 45,
+    "life": 509,
+    "line": 493,
+    "said": 495,
+    "low": 383,
+    "high": 639,
+    "inside": true
+   },
+   {
+    "name": "G45C2",
+    "way": 45,
+    "life": 442,
+    "line": 454,
+    "said": 494,
+    "low": 382,
+    "high": 638,
+    "inside": true
+   },
+   {
+    "name": "G45C3",
+    "way": 45,
+    "life": 464,
+    "line": 750,
+    "said": 573,
+    "low": 443,
+    "high": 740,
+    "inside": true
+   },
+   {
+    "name": "G45C4",
+    "way": 45,
+    "life": 556,
+    "line": 525,
+    "said": 523,
+    "low": 405,
+    "high": 676,
+    "inside": true
+   },
+   {
+    "name": "G4C1",
+    "way": 4,
+    "life": 851,
+    "line": 711,
+    "said": 719,
+    "low": 556,
+    "high": 929,
+    "inside": true
+   },
+   {
+    "name": "G4C2",
+    "way": 4,
+    "life": 872,
+    "line": 701,
+    "said": 731,
+    "low": 566,
+    "high": 944,
+    "inside": true
+   },
+   {
+    "name": "G4C3",
+    "way": 4,
+    "life": 963,
+    "line": 739,
+    "said": 738,
+    "low": 571,
+    "high": 954,
+    "inside": false
+   },
+   {
+    "name": "G4C4",
+    "way": 4,
+    "life": 747,
+    "line": 691,
+    "said": 696,
+    "low": 539,
+    "high": 900,
+    "inside": true
+   },
+   {
+    "name": "G50C1",
+    "way": 50,
+    "life": 983,
+    "line": 871,
+    "said": 1097,
+    "low": 849,
+    "high": 1418,
+    "inside": true
+   },
+   {
+    "name": "G50C2",
+    "way": 50,
+    "life": 712,
+    "line": 593,
+    "said": 1042,
+    "low": 806,
+    "high": 1346,
+    "inside": false
+   },
+   {
+    "name": "G50C3",
+    "way": 50,
+    "life": 1209,
+    "line": 777,
+    "said": 1013,
+    "low": 784,
+    "high": 1308,
+    "inside": true
+   },
+   {
+    "name": "G50C4",
+    "way": 50,
+    "life": 970,
+    "line": 392,
+    "said": 798,
+    "low": 617,
+    "high": 1031,
+    "inside": true
+   },
+   {
+    "name": "G53C4",
+    "way": 53,
+    "life": 476,
+    "line": 311,
+    "said": 482,
+    "low": 373,
+    "high": 623,
+    "inside": true
+   },
+   {
+    "name": "G56C1",
+    "way": 56,
+    "life": 824,
+    "line": 384,
+    "said": 694,
+    "low": 537,
+    "high": 897,
+    "inside": true
+   },
+   {
+    "name": "G56C2",
+    "way": 56,
+    "life": 785,
+    "line": 431,
+    "said": 725,
+    "low": 561,
+    "high": 937,
+    "inside": true
+   },
+   {
+    "name": "G56C3",
+    "way": 56,
+    "life": 681,
+    "line": 455,
+    "said": 718,
+    "low": 555,
+    "high": 927,
+    "inside": true
+   },
+   {
+    "name": "G56C4",
+    "way": 56,
+    "life": 637,
+    "line": 279,
+    "said": 573,
+    "low": 444,
+    "high": 741,
+    "inside": true
+   },
+   {
+    "name": "G57C1",
+    "way": 57,
+    "life": 1461,
+    "line": 722,
+    "said": 1002,
+    "low": 776,
+    "high": 1295,
+    "inside": false
+   },
+   {
+    "name": "G57C2",
+    "way": 57,
+    "life": 1550,
+    "line": 998,
+    "said": 1052,
+    "low": 814,
+    "high": 1360,
+    "inside": false
+   },
+   {
+    "name": "G57C3",
+    "way": 57,
+    "life": 1228,
+    "line": 1121,
+    "said": 1090,
+    "low": 844,
+    "high": 1409,
+    "inside": true
+   },
+   {
+    "name": "G57C4",
+    "way": 57,
+    "life": 1291,
+    "line": 1414,
+    "said": 1188,
+    "low": 919,
+    "high": 1535,
+    "inside": true
+   },
+   {
+    "name": "G59C1",
+    "way": 59,
+    "life": 1375,
+    "line": 859,
+    "said": 1033,
+    "low": 799,
+    "high": 1335,
+    "inside": false
+   },
+   {
+    "name": "G59C2",
+    "way": 59,
+    "life": 1347,
+    "line": 807,
+    "said": 1014,
+    "low": 785,
+    "high": 1311,
+    "inside": false
+   },
+   {
+    "name": "G59C3",
+    "way": 59,
+    "life": 1181,
+    "line": 715,
+    "said": 988,
+    "low": 765,
+    "high": 1277,
+    "inside": true
+   },
+   {
+    "name": "G59C4",
+    "way": 59,
+    "life": 1170,
+    "line": 866,
+    "said": 1032,
+    "low": 799,
+    "high": 1334,
+    "inside": true
+   },
+   {
+    "name": "G61C2",
+    "way": 61,
+    "life": 774,
+    "line": 533,
+    "said": 749,
+    "low": 580,
+    "high": 968,
+    "inside": true
+   },
+   {
+    "name": "G61C3",
+    "way": 61,
+    "life": 485,
+    "line": 578,
+    "said": 700,
+    "low": 542,
+    "high": 905,
+    "inside": false
+   },
+   {
+    "name": "G61C4",
+    "way": 61,
+    "life": 774,
+    "line": 382,
+    "said": 667,
+    "low": 516,
+    "high": 862,
+    "inside": true
+   },
+   {
+    "name": "G6C1",
+    "way": 6,
+    "life": 1024,
+    "line": 871,
+    "said": 1058,
+    "low": 819,
+    "high": 1367,
+    "inside": true
+   },
+   {
+    "name": "G6C2",
+    "way": 6,
+    "life": 1288,
+    "line": 923,
+    "said": 1108,
+    "low": 858,
+    "high": 1432,
+    "inside": true
+   },
+   {
+    "name": "G6C3",
+    "way": 6,
+    "life": 1361,
+    "line": 914,
+    "said": 1039,
+    "low": 804,
+    "high": 1342,
+    "inside": false
+   },
+   {
+    "name": "G6C4",
+    "way": 6,
+    "life": 990,
+    "line": 706,
+    "said": 1064,
+    "low": 823,
+    "high": 1375,
+    "inside": true
+   }
+  ]
+ }
+}
