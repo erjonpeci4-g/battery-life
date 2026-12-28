@@ -4,6 +4,7 @@
 |---|---|---|
 | Checking a simulator before trusting it (PyBaMM) | `tools_check/check_pybamm.py` | Film growth equals the textbook formula to 1 part in 10 million; the published ageing example gives the published picture |
 | Battery ageing simulation (PyBaMM) | `sim/cell.py`, `sim/run.py` | 384 virtual batteries, none failed, saved one by one and resumable |
+| Finding out why a simulation is wrong | `sim/why_heat.py` | Warm virtual batteries lived longer, against published tests. Switching one kind of damage off found the cause, and the chart was taken off the page |
 | Making a simulation faster without breaking it | `sim/check_fast.py` | Five times fewer simulated cycles, life within 0.3% of the full run |
 | Cleaning raw lab data | `real/download.py`, `real/prepare.py` | 10.3 GB of logs to a 2.6 MB table, 251 of 251 batteries, lost weeks handled |
 | Features from early data only | `learn/features.py`, `tests/test_core.py` | A test rewrites everything after the window; the inputs do not move |

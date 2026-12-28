@@ -36,6 +36,9 @@ Tools: PyBaMM 26.12.1 (BSD 3-clause), LightGBM 4.7 (MIT), scikit-learn, NumPy, S
 - **No second try.** The test came out worse than practice and the range too narrow. Nothing was changed after seeing it.
 - **Full run in Docker** starts from the two saved tables; making those again needs the 10 GB download and some hours of simulation.
 
+- **Temperature taken off the page.** Virtual batteries lived longer when warm, against published tests (Waldmann et al. 2014, J. Power Sources 262, 129: slowest ageing near 25 °C; a published model has the best temperature move up to 35 to 45 °C for fast charging, so a rise is not absurd, but one this strong also for slow charging is). Cause, by switching it off in `sim/why_heat.py` (`results/why_heat.json`): stress-driven loss of positive material, turned up 60 times by hand at 30 °C and without a heat setting of its own. Without it, heat ages the cell faster. Nothing was retuned and the test was not scored again.
+- **Two ranges, two numbers.** From habits alone (0 charges) the 80% range held for 81% of the 59 test batteries; after 100 charges it is narrower and held for 70% of the same 59. Each place now says which.
+
 ## Results (test batteries, scored once: 59 batteries, 15 ways of use, 14 families)
 | First full charges | Straight line | Final model | Gain, 90% interval | Range held (80% promised) |
 |---|---|---|---|---|

@@ -12,7 +12,7 @@ After the first 100 full charges, how far off is the forecast of the battery's l
 | This model | **32%** | **17%** |
 
 - There are only 15 ways of use in the test, so the gain is uncertain: 90% interval from 4 points worse to 29 better.
-- The range promised to be right 8 times in 10. It was right for 41 of 59 (70%).
+- The range promised to be right 8 times in 10. After 100 charges it was right for 41 of 59 (70%); the wider range from habits alone, used by the sliders, for 48 of 59 (81%).
 - Even batteries used in exactly the same way miss each other by 23%.
 - **Do simulated batteries help?** I wore out 384 virtual ones in PyBaMM. They did not dependably improve forecasts for real ones.
 - **A wrong exam flatters:** the same model is 16% off if check-ups are shuffled at random, 30% off when the way of use is new.
@@ -41,7 +41,7 @@ To make the tables again too: `pip install -r requirements.txt` (Python 3.12), t
 
 ## Limits
 
-One kind of small lithium pouch cell, used without a break at 30 °C. A phone or car battery will give other numbers. Heat and cold on the page come from simulation only.
+One kind of small lithium pouch cell, used without a break at 30 °C. A phone or car battery will give other numbers. It says nothing about heat or cold: the simulation got those wrong (see EXPLAIN.md).
 
 ## Credits
 

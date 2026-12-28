@@ -1,0 +1,182 @@
+[
+ {
+  "charge_c": 1.0,
+  "stress": true,
+  "temp_c": 15.0,
+  "charges": 218,
+  "kept": 0.8651,
+  "reached": 0.8501,
+  "losses": [
+   0.123,
+   0.239,
+   0.006,
+   1.856,
+   25.947
+  ]
+ },
+ {
+  "charge_c": 1.0,
+  "stress": true,
+  "temp_c": 30.0,
+  "charges": 219,
+  "kept": 0.9306,
+  "reached": 0.9253,
+  "losses": [
+   0.182,
+   0.349,
+   0.002,
+   0.526,
+   9.817
+  ]
+ },
+ {
+  "charge_c": 1.0,
+  "stress": true,
+  "temp_c": 42.0,
+  "charges": 219,
+  "kept": 0.9384,
+  "reached": 0.934,
+  "losses": [
+   0.241,
+   0.462,
+   0.001,
+   0.214,
+   4.988
+  ]
+ },
+ {
+  "charge_c": 1.0,
+  "stress": false,
+  "temp_c": 15.0,
+  "charges": 220,
+  "kept": 0.9763,
+  "reached": 0.9752,
+  "losses": [
+   0.126,
+   0.244,
+   0.007,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "charge_c": 1.0,
+  "stress": false,
+  "temp_c": 30.0,
+  "charges": 220,
+  "kept": 0.9665,
+  "reached": 0.9645,
+  "losses": [
+   0.183,
+   0.351,
+   0.002,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "charge_c": 1.0,
+  "stress": false,
+  "temp_c": 42.0,
+  "charges": 220,
+  "kept": 0.955,
+  "reached": 0.9525,
+  "losses": [
+   0.242,
+   0.463,
+   0.001,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "charge_c": 2.0,
+  "stress": true,
+  "temp_c": 15.0,
+  "charges": 168,
+  "kept": NaN,
+  "reached": 0.7773,
+  "losses": [
+   0.1,
+   0.193,
+   0.007,
+   1.445,
+   37.123
+  ]
+ },
+ {
+  "charge_c": 2.0,
+  "stress": true,
+  "temp_c": 30.0,
+  "charges": 219,
+  "kept": 0.8988,
+  "reached": 0.8888,
+  "losses": [
+   0.17,
+   0.325,
+   0.002,
+   0.532,
+   16.975
+  ]
+ },
+ {
+  "charge_c": 2.0,
+  "stress": true,
+  "temp_c": 42.0,
+  "charges": 219,
+  "kept": 0.9274,
+  "reached": 0.9214,
+  "losses": [
+   0.225,
+   0.431,
+   0.001,
+   0.214,
+   8.348
+  ]
+ },
+ {
+  "charge_c": 2.0,
+  "stress": false,
+  "temp_c": 15.0,
+  "charges": 220,
+  "kept": 0.9772,
+  "reached": 0.9761,
+  "losses": [
+   0.119,
+   0.23,
+   0.009,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "charge_c": 2.0,
+  "stress": false,
+  "temp_c": 30.0,
+  "charges": 220,
+  "kept": 0.9689,
+  "reached": 0.9668,
+  "losses": [
+   0.172,
+   0.329,
+   0.003,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "charge_c": 2.0,
+  "stress": false,
+  "temp_c": 42.0,
+  "charges": 220,
+  "kept": 0.9581,
+  "reached": 0.9557,
+  "losses": [
+   0.226,
+   0.433,
+   0.001,
+   0.0,
+   0.0
+  ]
+ }
+]

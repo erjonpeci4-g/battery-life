@@ -9,9 +9,9 @@
 2. **16% against 30%**: the same model in a wrong exam (check-ups shuffled) and a fair one (new ways of use). Measured on the 192 development batteries.
 3. **384 virtual batteries did not dependably help** predict real ones: 20.0% without, 20.2% with (development batteries).
 
-**Honest points to keep:** the 80% range held for 70% after 100 charges. Watching longer hardly helped (21% from habits alone, 19% after 200 charges, same 54 batteries). Temperature is simulation only.
+**Honest points to keep:** the forecast after 100 charges has an 80% range that held for 70% (41 of 59). The sliders use another forecast, from habits alone, with a wider range that held for 81% (48 of 59). Watching longer hardly helped (21% from habits alone, 19% after 200 charges, same 54 batteries). The simulation got temperature wrong (warm batteries lived longer), so it is not shown; EXPLAIN.md says why.
 
-**Do not say:** that it predicts phone or car batteries, that simulation improved it, that it is the first, or that the simulated part was tested on real batteries.
+**Do not say:** that it predicts phone or car batteries, that simulation improved it, that it is the first, or anything about heat or cold.
 
 **Built with:** PyBaMM, LightGBM, scikit-learn, Python, Docker. Page in plain HTML and Python.
 

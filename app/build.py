@@ -1,7 +1,7 @@
 """Makes app/data.json from the frozen results, so the app opens without any of the heavy tools. python app/build.py
 
 Habits: the model that knows only the way of use (N = 0), with its measured range. Batteries: the test batteries, scored once.
-Cold and heat: simulation only. It is the only part of the page that does not come from real batteries.
+No temperature on the page: the virtual batteries get it wrong (sim/why_heat.py) and the real ones were all kept at 30 °C.
 """
 import json, sys; sys.path.insert(0, ".")
 from pathlib import Path
@@ -38,22 +38,11 @@ def batteries():
     return out
 
 
-def temperature():
-    """Simulated batteries only: the middle life in four bands of temperature, over the same spread of charging and use."""
-    s = [c for c in simulated() if c["life"] == c["life"]]
-    out = []
-    for lo, hi in ((10, 19), (19, 28), (28, 36), (36, 45.1)):
-        v = [c["life"] for c in s if lo <= c["temp_c"] < hi]
-        if v:
-            out.append(dict(low=lo, high=round(hi), n=len(v), life=round(float(np.median(v)))))
-    return out
-
-
 if __name__ == "__main__":
     t, d, x = (json.loads(Path(f"results/{f}.json").read_text()) for f in ("test", "dev", "context"))
     pick = lambda r: {k: dict(mape=v["mape"], median=v["median"]) for k, v in r["methods"].items()}
-    data = dict(charge=CHARGE, depth=DEPTH, use=USE, habits=habits(), batteries=batteries(), temperature=temperature(), n=N,
+    data = dict(charge=CHARGE, depth=DEPTH, use=USE, habits=habits(), batteries=batteries(), virtual=len(simulated()), n=N,
                 windows={n: dict(batteries=v["batteries"], range=v["range"], methods=pick(v)) for n, v in t.items()}, gain_90=t[str(N)]["gain_over_line_90"], leakage=d["leakage"],
                 practice={k: d["windows"][str(N)]["methods"][k]["mape"] for k in ("real only", "real + simulator's guess")}, same=x["same"], twins=x["twins"])
     Path("app/data.json").write_text(json.dumps(data, separators=(",", ":")))
-    print(len(data["habits"]), "ways,", len(data["batteries"]), "test batteries,", Path("app/data.json").stat().st_size // 1024, "KB", data["temperature"])
+    print(len(data["habits"]), "ways,", len(data["batteries"]), "test batteries,", Path("app/data.json").stat().st_size // 1024, "KB")

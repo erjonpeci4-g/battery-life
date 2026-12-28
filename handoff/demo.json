@@ -4779,31 +4779,5 @@
    "mape_low": 30.02,
    "mape_high": 30.87
   }
- },
- "temperature_simulated_only": [
-  {
-   "low": 10,
-   "high": 19,
-   "n": 51,
-   "life": 185
-  },
-  {
-   "low": 19,
-   "high": 28,
-   "n": 48,
-   "life": 307
-  },
-  {
-   "low": 28,
-   "high": 36,
-   "n": 234,
-   "life": 413
-  },
-  {
-   "low": 36,
-   "high": 45,
-   "n": 51,
-   "life": 814
-  }
- ]
+ }
 }

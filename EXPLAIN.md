@@ -51,8 +51,22 @@ A battery test takes months, because you must wear the battery out to know how l
 ## Limits
 - One kind of small, cheap battery, worn without pauses at 30 °C. A phone or car battery will differ.
 - Real batteries also age while lying around. These tests do not show that, so the page never says "years".
-- Heat and cold come from simulation only.
+- Nothing here about heat and cold: the real batteries were all kept at 30 °C, and the simulation gets it wrong (next section).
 - 15 ways of use (14 after merging near-twins) is a small exam: the ranges around the scores are wide.
+
+## Why the page says nothing about heat
+The virtual batteries lasted longer the warmer they were: about 190 full charges at 10 to 19 °C and 810 at 36 to 45 °C. Published tests say otherwise. Waldmann et al. (2014) found the slowest ageing near 25 °C, faster in the cold (lithium plates out) and faster in the heat (the film grows, the positive electrode wears).
+
+I looked for the reason (`sim/why_heat.py`): the same virtual battery at 15, 30 and 42 °C, with one kind of damage switched on and off.
+
+| Charged in 1 hour, capacity left after 200 full charges | 15 °C | 30 °C | 42 °C |
+|---|---|---|---|
+| As I had set it | 87% | 93% | 94% |
+| Without damage from mechanical stress | 97.6% | 96.7% | 95.5% |
+
+Without stress damage, heat does harm, because the film grows faster. But stress damage was by far the biggest part of the wear. Cold makes lithium move slowly inside the particles, so stress builds up and material is lost. The published settings have no direct effect of heat on that damage, and I had turned it up 60 times by hand to match batteries at 30 °C. Nothing at 30 °C could show me the mistake at other temperatures. It was not plating: almost none happened in these runs.
+
+So the chart came off the page. It was a fault of my settings, not a finding. The model for real batteries does not depend on it.
 
 ## Ten questions you may be asked
 1. **Why not split the batteries at random?** Four batteries were used in exactly the same way. If three are in training, the fourth is nearly known. The question is about new ways of use.
