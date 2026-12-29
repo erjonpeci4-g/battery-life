@@ -41,7 +41,7 @@ To make the tables again too: `pip install -r requirements.txt` (Python 3.12), t
 
 ## Limits
 
-One kind of small lithium pouch cell, used without a break at 30 °C. A phone or car battery will give other numbers. It says nothing about heat or cold: the simulation got those wrong (see EXPLAIN.md).
+One kind of small lithium pouch cell, used without a break at 30 °C. A phone or car battery will give other numbers. It says nothing about heat or cold: the simulation got those wrong.
 
 ## Credits
 
